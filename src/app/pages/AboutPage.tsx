@@ -98,6 +98,7 @@ export function AboutPage() {
           >
             <ImageWithFallback
               src="/about-us-image.png"
+              sizes="(min-width: 1024px) 580px, 100vw"
               alt="Euphoric's black and gold botanical brand setting"
               className="w-full h-full object-cover"
             />
@@ -147,6 +148,8 @@ export function AboutPage() {
                 <div className="aspect-[4/5] overflow-hidden">
                   <ImageWithFallback
                     src={collection.image}
+                    loading="lazy"
+                    sizes="(min-width: 768px) 33vw, 100vw"
                     alt={`Euphoric ${collection.category.toLowerCase()} fragrance collection`}
                     className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105 group-focus-visible:scale-105"
                   />

@@ -1,6 +1,7 @@
 import "server-only";
 
 import { cache } from "react";
+import { connection } from "next/server";
 import {
   getProductById,
   products as fallbackProducts,
@@ -8,7 +9,34 @@ import {
   type ProductCategory,
 } from "../data/products";
 import type { ProductRow } from "../types/database";
-import { createSupabaseServerClient } from "./supabase/server";
+import { createClient } from "@supabase/supabase-js";
+import type { Database } from "../types/database";
+import {
+  isSupabaseConfigured,
+  requirePublicSupabaseConfig,
+} from "./supabase/config";
+
+// All queries here explicitly select active products under the public RLS policy.
+// Never read a session or share a cached price across requests. PostgREST retries
+// can otherwise add 1 + 2 + 4 seconds before the existing fallback is reached.
+const getPublicCatalogClient = cache(async () => {
+  if (!isSupabaseConfigured) return null;
+  await connection();
+  const { url, key } = requirePublicSupabaseConfig();
+  return createClient<Database>(url, key, {
+    auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+    global: {
+      fetch: (input, init) => {
+        const deadline = AbortSignal.timeout(2500);
+        return fetch(input, {
+          ...init,
+          cache: "no-store",
+          signal: init?.signal ? AbortSignal.any([init.signal, deadline]) : deadline,
+        });
+      },
+    },
+  });
+});
 
 const categoryLabels: Record<ProductRow["category"], ProductCategory> = {
   men: "Men",
@@ -65,7 +93,7 @@ function toStorefrontSummary(row: ProductSummaryRow): Product {
 }
 
 export const getStorefrontProducts = cache(async (): Promise<Product[]> => {
-  const supabase = await createSupabaseServerClient();
+  const supabase = await getPublicCatalogClient();
   if (!supabase) return fallbackProducts;
 
   const { data, error } = await supabase
@@ -75,7 +103,8 @@ export const getStorefrontProducts = cache(async (): Promise<Product[]> => {
     )
     .eq("is_active", true)
     .order("is_featured", { ascending: false })
-    .order("name");
+    .order("name")
+    .retry(false);
 
   if (error) {
     console.error("Storefront product query failed.", { code: error.code });
@@ -87,7 +116,7 @@ export const getStorefrontProducts = cache(async (): Promise<Product[]> => {
 
 export const getStorefrontProductBySlug = cache(
   async (slug: string): Promise<Product | undefined> => {
-    const supabase = await createSupabaseServerClient();
+    const supabase = await getPublicCatalogClient();
     if (!supabase) return getProductById(slug);
 
     const { data, error } = await supabase
@@ -95,7 +124,8 @@ export const getStorefrontProductBySlug = cache(
       .select("*")
       .eq("slug", slug)
       .eq("is_active", true)
-      .maybeSingle();
+      .maybeSingle()
+      .retry(false);
 
     if (error) {
       console.error("Storefront product detail query failed.", {
@@ -109,7 +139,7 @@ export const getStorefrontProductBySlug = cache(
 );
 
 export async function getFeaturedStorefrontProducts(limit = 4) {
-  const supabase = await createSupabaseServerClient();
+  const supabase = await getPublicCatalogClient();
   if (!supabase) {
     const preferred = [
       "hero-burberry-men",
@@ -131,7 +161,8 @@ export async function getFeaturedStorefrontProducts(limit = 4) {
     .eq("is_active", true)
     .eq("is_featured", true)
     .order("updated_at", { ascending: false })
-    .limit(limit);
+    .limit(limit)
+    .retry(false);
 
   if (error || !data?.length) {
     return (await getStorefrontProducts()).slice(0, limit);
@@ -143,7 +174,7 @@ export async function getRelatedStorefrontProducts(
   product: Product,
   limit = 3,
 ) {
-  const supabase = await createSupabaseServerClient();
+  const supabase = await getPublicCatalogClient();
   if (!supabase) {
     return fallbackProducts
       .filter(
@@ -153,6 +184,10 @@ export async function getRelatedStorefrontProducts(
       )
       .slice(0, limit);
   }
+
+  // A bundled object from a configured deployment means the detail read
+  // already failed. Avoid a second trip to the same unavailable upstream.
+  if (getProductById(product.id) === product) return [];
 
   const category = product.category.toLowerCase() as ProductRow["category"];
   const { data, error } = await supabase
@@ -164,7 +199,8 @@ export async function getRelatedStorefrontProducts(
     .eq("category", category)
     .neq("slug", product.id)
     .order("is_featured", { ascending: false })
-    .limit(limit);
+    .limit(limit)
+    .retry(false);
 
   if (error) return [];
   return (data ?? []).map(toStorefrontSummary);
@@ -177,7 +213,7 @@ export async function searchStorefrontProducts(
   const normalized = query.trim().replace(/[,%()]/g, "").slice(0, 80);
   if (normalized.length < 2) return [];
 
-  const supabase = await createSupabaseServerClient();
+  const supabase = await getPublicCatalogClient();
   if (!supabase) {
     const lower = normalized.toLowerCase();
     return fallbackProducts
@@ -200,7 +236,8 @@ export async function searchStorefrontProducts(
       `name.ilike.%${normalized}%,brand.ilike.%${normalized}%,sku.ilike.%${normalized}%`,
     )
     .order("name")
-    .limit(limit);
+    .limit(limit)
+    .retry(false);
 
   if (error) {
     console.error("Storefront search failed.", { code: error.code });

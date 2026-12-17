@@ -1,3 +1,4 @@
+import LoadingShop from "./loading";
 import { Suspense } from "react";
 import { ShopPage } from "../pages/ShopPage";
 import { getStorefrontProducts } from "../lib/products";
@@ -9,12 +10,13 @@ export const metadata = {
 };
 
 export default async function Page() {
-  const products = await getStorefrontProducts();
+  const products = (await getStorefrontProducts()).map(
+    ({ id, name, brand, category, price, sizeMl, image }) =>
+      ({ id, name, brand, category, price, sizeMl, image }),
+  );
 
   return (
-    <Suspense
-      fallback={<div className="min-h-screen bg-[#0A0A0A]" aria-hidden="true" />}
-    >
+    <Suspense fallback={<LoadingShop />}>
       <ShopPage products={products} />
     </Suspense>
   );

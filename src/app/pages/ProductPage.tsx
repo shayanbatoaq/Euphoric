@@ -58,6 +58,8 @@ export function ProductPage({
           >
             <ImageWithFallback
               src={product.image}
+              sizes="(min-width: 1024px) 580px, 100vw"
+              fetchPriority="high"
               alt={`${product.displayName} perfume impression`}
               className="w-full h-full object-cover"
             />

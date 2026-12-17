@@ -3,6 +3,7 @@
 import {
   createContext,
   useContext,
+  useCallback,
   useEffect,
   useMemo,
   useState,
@@ -17,6 +18,9 @@ import {
 import { getAuthRedirectOrigin } from "../lib/auth-redirect";
 
 const CART_STORAGE_KEY = "euphoric-cart-v1";
+
+export type CartProduct = Omit<Product, "notes" | "longDescription">;
+type CartEntry = Omit<CartProduct, "displayName">;
 
 export interface CartLine {
   productId: string;
@@ -51,8 +55,7 @@ interface StorefrontContextValue {
   cartReady: boolean;
   cartQuantity: number;
   cartSubtotal: number;
-  catalog: Product[];
-  getProduct: (productId: string) => Product | undefined;
+  getProduct: (productId: string) => CartProduct | undefined;
   addToCart: (productId: string, quantity?: number) => void;
   updateCartQuantity: (productId: string, quantity: number) => void;
   removeFromCart: (productId: string) => void;
@@ -70,6 +73,15 @@ interface StorefrontContextValue {
     provider: Extract<Provider, "google">,
   ) => Promise<AuthActionResult>;
   signOut: () => Promise<AuthActionResult>;
+}
+
+// Cards only need this stable callback. Opening a panel should not redraw the grid.
+const AddToCartContext = createContext<StorefrontContextValue["addToCart"] | null>(null);
+
+export function useAddToCart() {
+  const add = useContext(AddToCartContext);
+  if (!add) throw new Error("Missing StorefrontProvider");
+  return add;
 }
 
 const StorefrontContext = createContext<StorefrontContextValue | null>(null);
@@ -95,7 +107,7 @@ export function StorefrontProvider({
   catalog,
 }: {
   children: ReactNode;
-  catalog: Product[];
+  catalog: CartEntry[];
 }) {
   const [searchOpen, setSearchOpen] = useState(false);
   const [accountOpen, setAccountOpen] = useState(false);
@@ -105,7 +117,10 @@ export function StorefrontProvider({
   const [user, setUser] = useState<User | null>(null);
   const [authLoading, setAuthLoading] = useState(true);
   const productsById = useMemo(
-    () => new Map(catalog.map((product) => [product.id, product])),
+    () => new Map(catalog.map((product) => [
+      product.id,
+      { ...product, displayName: `${product.name} by ${product.brand}` },
+    ] as const)),
     [catalog],
   );
   const getProduct = (productId: string) => productsById.get(productId);
@@ -173,13 +188,13 @@ export function StorefrontProvider({
     setAccountOpen(true);
   };
 
-  const openCart = () => {
+  const openCart = useCallback(() => {
     setSearchOpen(false);
     setAccountOpen(false);
     setCartOpen(true);
-  };
+  }, []);
 
-  const addToCart = (productId: string, quantity = 1) => {
+  const addToCart = useCallback((productId: string, quantity = 1) => {
     if (!productsById.has(productId)) {
       return;
     }
@@ -206,7 +221,7 @@ export function StorefrontProvider({
     });
 
     openCart();
-  };
+  }, [openCart, productsById]);
 
   const updateCartQuantity = (productId: string, quantity: number) => {
     if (quantity <= 0) {
@@ -368,7 +383,6 @@ export function StorefrontProvider({
     cartReady,
     cartQuantity,
     cartSubtotal,
-    catalog,
     getProduct,
     addToCart,
     updateCartQuantity,
@@ -385,7 +399,7 @@ export function StorefrontProvider({
 
   return (
     <StorefrontContext.Provider value={value}>
-      {children}
+      <AddToCartContext.Provider value={addToCart}>{children}</AddToCartContext.Provider>
     </StorefrontContext.Provider>
   );
 }

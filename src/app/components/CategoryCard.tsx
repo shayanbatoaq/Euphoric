@@ -23,6 +23,8 @@ export function CategoryCard({ title, image, link }: CategoryCardProps) {
           {/* Image */}
           <ImageWithFallback
             src={image}
+            loading="lazy"
+            sizes="(min-width: 768px) 33vw, 100vw"
             alt={title}
             className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
           />

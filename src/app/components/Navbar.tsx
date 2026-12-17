@@ -75,6 +75,7 @@ export function Navbar() {
                 aria-label="Euphoric home"
               >
                 <Image
+                  unoptimized
                   src="/euphoric-logo.png"
                   alt="Euphoric"
                   width={339}
