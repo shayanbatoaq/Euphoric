@@ -67,6 +67,8 @@ export function HomePage({
               <div className="relative aspect-square glow-silver">
                 <ImageWithFallback
                   src="/hero-banner-image.png"
+                  sizes="(min-width: 1024px) 580px, 100vw"
+                  fetchPriority="high"
                   alt="Euphoric Voyage perfume"
                   className="w-full h-full object-cover"
                 />
@@ -159,6 +161,8 @@ export function HomePage({
             >
               <ImageWithFallback
                 src="/about-us-image.png"
+                loading="lazy"
+                sizes="(min-width: 1024px) 580px, 100vw"
                 alt="Euphoric's black and gold botanical brand setting"
                 className="w-full h-full object-cover"
               />

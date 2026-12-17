@@ -12,6 +12,6 @@ export async function GET(request: NextRequest) {
   const products = await searchStorefrontProducts(query);
   return NextResponse.json(
     { products },
-    { headers: { "Cache-Control": "public, max-age=30, stale-while-revalidate=60" } },
+    { headers: { "Cache-Control": "private, no-store" } },
   );
 }

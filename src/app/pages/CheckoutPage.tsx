@@ -24,11 +24,11 @@ import { DEFAULT_SHIPPING_FEE } from "../lib/commerce";
 import { pakistanCities } from "../data/pakistan-cities";
 import {
   type CheckoutDetails,
+  type CartProduct,
   useStorefront,
 } from "../context/StorefrontContext";
 import {
   formatProductPrice,
-  type Product,
 } from "../data/products";
 
 interface CheckoutResponse {
@@ -622,7 +622,7 @@ function OrderSummary({
   items: Array<{
     productId: string;
     quantity: number;
-    product: Product;
+    product: CartProduct;
   }>;
   cartQuantity: number;
   cartSubtotal: number;

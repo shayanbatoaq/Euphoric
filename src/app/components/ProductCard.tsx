@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "motion/react";
+import { memo } from "react";
 import Link from "next/link";
 import { ShoppingBag } from "lucide-react";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
@@ -9,14 +9,14 @@ import {
   getCategoryShopHref,
   type Product,
 } from "../data/products";
-import { useStorefront } from "../context/StorefrontContext";
+import { useAddToCart } from "../context/StorefrontContext";
 
-type ProductCardProps = Pick<
+export type ProductCardProps = Pick<
   Product,
   "id" | "name" | "brand" | "category" | "price" | "sizeMl" | "image"
 >;
 
-export function ProductCard({
+export const ProductCard = memo(function ProductCard({
   id,
   name,
   brand,
@@ -26,17 +26,13 @@ export function ProductCard({
   image,
 }: ProductCardProps) {
   const productTitle = `${name} by ${brand}`;
-  const { addToCart } = useStorefront();
+  const addToCart = useAddToCart();
 
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true }}
-      className="group"
-    >
+    <div className="group product-card">
       <div className="relative overflow-hidden border border-[#C0C0C0]/10 bg-[#1C1C1E] hover-lift">
         <Link
+          prefetch={false}
           href={`/product/${id}`}
           className="block"
           aria-label={`View ${productTitle}`}
@@ -45,6 +41,7 @@ export function ProductCard({
             <ImageWithFallback
               src={image}
               alt={`${productTitle} product placeholder`}
+              sizes="(min-width: 1280px) 300px, (min-width: 640px) 45vw, 100vw"
               loading="lazy"
               className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
             />
@@ -63,6 +60,7 @@ export function ProductCard({
         </div>
 
         <Link
+          prefetch={false}
           href={getCategoryShopHref(category)}
           className="glass-light absolute left-4 top-4 px-3 py-1 text-xs uppercase tracking-widest text-[#D9D9D9] transition-colors hover:text-white"
           aria-label={`Shop ${category} fragrances`}
@@ -73,7 +71,7 @@ export function ProductCard({
 
       {/* Product Info */}
       <div className="mt-4 space-y-2">
-        <Link href={`/product/${id}`}>
+        <Link prefetch={false} href={`/product/${id}`}>
           <h3 className="font-playfair text-xl text-[#F5F5F5] hover:text-[#C0C0C0] transition-colors">
             {name} <span className="text-[#C0C0C0]">by {brand}</span>
           </h3>
@@ -93,6 +91,6 @@ export function ProductCard({
           </button>
         </div>
       </div>
-    </motion.div>
+    </div>
   );
-}
+});

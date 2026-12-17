@@ -32,7 +32,10 @@ export const metadata: Metadata = {
 };
 
 export default async function RootLayout({ children }: { children: ReactNode }) {
-  const catalog = await getStorefrontProducts();
+  const catalog = (await getStorefrontProducts()).map(
+    ({ id, name, brand, category, price, sizeMl, shortDescription, image }) =>
+      ({ id, name, brand, category, price, sizeMl, shortDescription, image }),
+  );
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
   const organization = {
     "@context": "https://schema.org",
@@ -48,6 +51,10 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
 
   return (
     <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+      </head>
       <body>
         <script
           type="application/ld+json"

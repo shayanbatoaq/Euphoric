@@ -3,16 +3,15 @@
 import { useState } from "react";
 import { motion } from "motion/react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { ProductCard } from "../components/ProductCard";
+import { ProductCard, type ProductCardProps } from "../components/ProductCard";
 import { ChevronDown, SlidersHorizontal, X } from "lucide-react";
 import {
   getProductCategoriesFromValues,
   productCategories,
-  type Product,
   type ProductCategory,
 } from "../data/products";
 
-export function ShopPage({ products }: { products: Product[] }) {
+export function ShopPage({ products }: { products: ProductCardProps[] }) {
   const [sortBy, setSortBy] = useState("featured");
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
   const pathname = usePathname();
