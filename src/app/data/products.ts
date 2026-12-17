@@ -124,7 +124,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh and aquatic fragrance that develops from Green Mandarin into Sea Notes, Juniper Berries, finishing with Cashmeran, Amber.",
     "longDescription": "Chrome Extreme by Azzaro is a fresh, aquatic fragrance with a confident masculine character. It opens with Green Mandarin, creating the first bright and expressive impression. The heart develops through Sea Notes, Juniper Berries, adding texture and character as the scent settles. In the dry down, Cashmeran, Amber provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/chrome-extreme-azzaro-men-50ml-178f9f87.webp"
   },
   {
     "id": "chrome-intense-azzaro-men",
@@ -155,7 +155,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Grapefruit, Bergamot into Ozonic Notes, Jasmine, finishing with Mate, Woody Notes.",
     "longDescription": "Chrome Intense by Azzaro is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Grapefruit, Bergamot, Ginger, Hedione, creating the first bright and expressive impression. The heart develops through Ozonic Notes, Jasmine, Lichen, adding texture and character as the scent settles. In the dry down, Mate, Woody Notes, Musk, Amber provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/chrome-intense-azzaro-men-50ml-bbadf421.webp"
   },
   {
     "id": "silver-black-pour-homme-azzaro-men",
@@ -186,7 +186,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and woody fragrance that develops from Apple, Lime into Juniper, Coriander, finishing with Patchouli, White Musk.",
     "longDescription": "Silver Black Pour Homme by Azzaro is a fresh, spicy, woody fragrance with a confident masculine character. It opens with Apple, Lime, Anise, Bergamot, creating the first bright and expressive impression. The heart develops through Juniper, Coriander, Cardamom, adding texture and character as the scent settles. In the dry down, Patchouli, White Musk, Sandalwood, Vetiver provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/silver-black-pour-homme-azzaro-men-50ml-6838212d.webp"
   },
   {
     "id": "wanted-azzaro-men",
@@ -250,7 +250,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and warm fragrance that develops from Cinnamon, Mandarin Orange into Incense, Red Cedar, finishing with Tobacco, Vanilla.",
     "longDescription": "Wanted By Night by Azzaro is a fresh, spicy, warm fragrance with a confident masculine character. It opens with Cinnamon, Mandarin Orange, Lavender, Lemon, creating the first bright and expressive impression. The heart develops through Incense, Red Cedar, Cumin, Fruity Notes, adding texture and character as the scent settles. In the dry down, Tobacco, Vanilla, Leather, Cedar provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, spicy, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/wanted-by-night-azzaro-men-50ml-9a47e147.webp"
   },
   {
     "id": "hero-burberry-men",
@@ -305,7 +305,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and woody fragrance that develops from Cinnamon, Lavender into Leather, Mimosa, finishing with Tobacco Leaf, Opoponax.",
     "longDescription": "London For Men by Burberry is a fresh, spicy, woody fragrance with a confident masculine character. It opens with Cinnamon, Lavender, Bergamot, creating the first bright and expressive impression. The heart develops through Leather, Mimosa, adding texture and character as the scent settles. In the dry down, Tobacco Leaf, Opoponax, Guaiac Wood, Oakmoss provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/london-for-men-burberry-men-50ml-6c6282c2.webp"
   },
   {
     "id": "the-beat-men-burberry-men",
@@ -332,7 +332,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Black Pepper, Citron into Geranium, Thyme, finishing with Vetiver, Woody Notes.",
     "longDescription": "The Beat Men by Burberry is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Black Pepper, Citron, Violet, creating the first bright and expressive impression. The heart develops through Geranium, Thyme, adding texture and character as the scent settles. In the dry down, Vetiver, Woody Notes provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/the-beat-men-burberry-men-50ml-00e12b88.webp"
   },
   {
     "id": "weekend-men-burberry-men",
@@ -364,7 +364,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, warm, and woody fragrance that develops from Lemon, Grapefruit into Ivy, Oakmoss, finishing with Honey, Amber.",
     "longDescription": "Weekend Men by Burberry is a fresh, warm, woody fragrance with a confident masculine character. It opens with Lemon, Grapefruit, Bergamot, Mandarin, creating the first bright and expressive impression. The heart develops through Ivy, Oakmoss, Sandalwood, adding texture and character as the scent settles. In the dry down, Honey, Amber, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, warm, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/weekend-men-burberry-men-50ml-fa3294e1.webp"
   },
   {
     "id": "weekend-woman-burberry-women",
@@ -395,7 +395,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and woody fragrance that develops from Mignonette, Mandarin Orange into Nectarine, Peach Blossom, finishing with Musk, Sandalwood.",
     "longDescription": "Weekend Woman by Burberry is a fresh, floral, woody fragrance with an elegant feminine character. It opens with Mignonette, Mandarin Orange, Sage, creating the first bright and expressive impression. The heart develops through Nectarine, Peach Blossom, Rose Hip, Iris, adding texture and character as the scent settles. In the dry down, Musk, Sandalwood, Cedar provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/weekend-woman-burberry-women-50ml-5bfa5012.webp"
   },
   {
     "id": "aqva-pour-homme-marine-bvlgari-men",
@@ -424,7 +424,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and floral fragrance that develops from Grapefruit, Neroli into Water Notes, Seaweed, finishing with Virginia Cedar, Amber.",
     "longDescription": "Aqva Pour Homme Marine by BVLGARI is a fresh, aquatic, floral fragrance with a confident masculine character. It opens with Grapefruit, Neroli, Mandarin, Petitgrain, creating the first bright and expressive impression. The heart develops through Water Notes, Seaweed, Rosemary, adding texture and character as the scent settles. In the dry down, Virginia Cedar, Amber provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/aqva-pour-homme-marine-bvlgari-men-50ml-94cef0dd.webp"
   },
   {
     "id": "bvlgari-le-gemme-tygar-bvlgari-men",
@@ -451,7 +451,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and woody fragrance that develops from Grapefruit into Ginger, Ambrette, finishing with Ambroxan, Musk.",
     "longDescription": "BVLGARI LE GEMME TYGAR by Bvlgari is a fresh, spicy, woody fragrance with a confident masculine character. It opens with Grapefruit, creating the first bright and expressive impression. The heart develops through Ginger, Ambrette, adding texture and character as the scent settles. In the dry down, Ambroxan, Musk, Patchouli, Vetiver provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/bvlgari-le-gemme-tygar-bvlgari-men-50ml-3c2d4649.webp"
   },
   {
     "id": "bvlgari-man-bvlgari-men",
@@ -510,7 +510,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, woody, and deep fragrance that develops from Citrus Notes, Coriander into Cypress, Vetiver, finishing with Benzoin.",
     "longDescription": "Bvlgari MAN - Wood Essence by Bvlgari is a fresh, woody, deep fragrance with a confident masculine character. It opens with Citrus Notes, Coriander, creating the first bright and expressive impression. The heart develops through Cypress, Vetiver, Cedar, adding texture and character as the scent settles. In the dry down, Benzoin provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, woody, deep fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/bvlgari-man-wood-essence-bvlgari-men-50ml-70385ffd.webp"
   },
   {
     "id": "man-in-black-bvlgari-men",
@@ -567,7 +567,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy, floral, and warm fragrance that develops from Spices, Rum into Leather, Tuberose, finishing with Guaiac Wood, Tonka Bean.",
     "longDescription": "MAN IN BLACK INTENSE by BVLGARI is a spicy, floral, warm fragrance with a confident masculine character. It opens with Spices, Rum, creating the first bright and expressive impression. The heart develops through Leather, Tuberose, Iris, adding texture and character as the scent settles. In the dry down, Guaiac Wood, Tonka Bean, Benzoin provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy spicy, floral, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/man-in-black-intense-bvlgari-men-50ml-ecca39a8.webp"
   },
   {
     "id": "ck-one-calvin-klien-unisex",
@@ -636,7 +636,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A floral, warm, and woody fragrance that develops from Passion Flower, Red Poppy into Blackberry, Dark Chocolate, finishing with Vanilla, Musk.",
     "longDescription": "CK One Shock For Her by Calvin Klien is a floral, warm, woody fragrance with an elegant feminine character. It opens with Passion Flower, Red Poppy, Peony, creating the first bright and expressive impression. The heart develops through Blackberry, Dark Chocolate, Jasmine, Narcissus, adding texture and character as the scent settles. In the dry down, Vanilla, Musk, Amber, Patchouli provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy floral, warm, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/ck-one-shock-for-her-calvin-klien-women-50ml-fcda0334.webp"
   },
   {
     "id": "ck-one-shock-for-him-calvin-klien-men",
@@ -668,7 +668,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy, woody, and deep fragrance that develops from Lavender, Clementine into Cardamom, Pepper, finishing with Tobacco, Amber.",
     "longDescription": "CK One Shock For Him by Calvin Klien is a spicy, woody, deep fragrance with a confident masculine character. It opens with Lavender, Clementine, Cucumber, creating the first bright and expressive impression. The heart develops through Cardamom, Pepper, Osmanthus, Basil, adding texture and character as the scent settles. In the dry down, Tobacco, Amber, Patchouli, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy spicy, woody, deep fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/ck-one-shock-for-him-calvin-klien-men-50ml-4c5d6b19.webp"
   },
   {
     "id": "deep-euphoria-for-women-calvin-klien-women",
@@ -698,7 +698,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and spicy fragrance that develops from Cascalone, White Pepper into Black Rose, Peony, finishing with Patchouli, Musk.",
     "longDescription": "Deep Euphoria For Women by Calvin Klien is a fresh, aquatic, spicy fragrance with an elegant feminine character. It opens with Cascalone, White Pepper, Mandarin Leaf, creating the first bright and expressive impression. The heart develops through Black Rose, Peony, Jasmine Sambac, Geranium, adding texture and character as the scent settles. In the dry down, Patchouli, Musk, Woody Notes provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic, spicy fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/deep-euphoria-for-women-calvin-klien-women-50ml-e2512d81.webp"
   },
   {
     "id": "endless-euphoria-calvin-klien-women",
@@ -727,7 +727,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and woody fragrance that develops from Cherry Blossom, Mandarin Orange into Rose, Violet, finishing with Musk, Bamboo.",
     "longDescription": "Endless Euphoria by Calvin Klien is a fresh, floral, woody fragrance with an elegant feminine character. It opens with Cherry Blossom, Mandarin Orange, Bergamot, creating the first bright and expressive impression. The heart develops through Rose, Violet, Syringa, adding texture and character as the scent settles. In the dry down, Musk, Bamboo, Sandalwood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/endless-euphoria-calvin-klien-women-50ml-652989a7.webp"
   },
   {
     "id": "eternity-for-men-calvin-klien-men",
@@ -762,7 +762,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and woody fragrance that develops from Lavender, Lemon into Sage, Juniper Berries, finishing with Sandalwood, Musk.",
     "longDescription": "Eternity For Men by Calvin Klien is a fresh, floral, woody fragrance with a confident masculine character. It opens with Lavender, Lemon, Bergamot, Mandarin Orange, creating the first bright and expressive impression. The heart develops through Sage, Juniper Berries, Basil, Geranium, adding texture and character as the scent settles. In the dry down, Sandalwood, Musk, Vetiver, Brazilian Rosewood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/eternity-for-men-calvin-klien-men-50ml-385b4655.webp"
   },
   {
     "id": "eternity-moment-calvin-klien-women",
@@ -794,7 +794,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A aquatic, floral, and woody fragrance that develops from Litchi, Raspberry into Chinese Pink Peony, Jasmine, finishing with Musk, Brazilian Rosewood.",
     "longDescription": "Eternity Moment by Calvin Klien is a aquatic, floral, woody fragrance with an elegant feminine character. It opens with Litchi, Raspberry, Melon, Guava, creating the first bright and expressive impression. The heart develops through Chinese Pink Peony, Jasmine, Water Lily, Passion Flower, adding texture and character as the scent settles. In the dry down, Musk, Brazilian Rosewood, Sandalwood, Cashmere Wood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy aquatic, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/eternity-moment-calvin-klien-women-50ml-798f60e4.webp"
   },
   {
     "id": "eternity-summer-for-men-calvin-klien-men",
@@ -823,7 +823,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and woody fragrance that develops from Bergamot, Lime into Sea Salt, Sage, finishing with Cedar, Amber.",
     "longDescription": "ETERNITY SUMMER for Men by Calvin Klien is a fresh, aquatic, woody fragrance with a confident masculine character. It opens with Bergamot, Lime, Coriander, creating the first bright and expressive impression. The heart develops through Sea Salt, Sage, Basil, adding texture and character as the scent settles. In the dry down, Cedar, Amber, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/eternity-summer-for-men-calvin-klien-men-50ml-220188af.webp"
   },
   {
     "id": "euphoria-for-men-calvin-klien-men",
@@ -852,7 +852,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy and woody fragrance that develops from Ginger, Pepper into Black Basil, Sage, finishing with Amber, Suede.",
     "longDescription": "Euphoria for Men by Calvin Klien is a spicy, woody fragrance with a confident masculine character. It opens with Ginger, Pepper, creating the first bright and expressive impression. The heart develops through Black Basil, Sage, Cedar, adding texture and character as the scent settles. In the dry down, Amber, Suede, Patchouli, Brazilian Redwood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy spicy, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/euphoria-for-men-calvin-klien-men-50ml-30478097.webp"
   },
   {
     "id": "euphoria-for-women-calvin-klien-women",
@@ -882,7 +882,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A floral fragrance that develops from Pomegranate, Persimmon into Black Orchid, Lotus, finishing with Mahogany, Amber.",
     "longDescription": "Euphoria for Women by Calvin Klien is a floral fragrance with an elegant feminine character. It opens with Pomegranate, Persimmon, Green Accord, creating the first bright and expressive impression. The heart develops through Black Orchid, Lotus, Champaca, adding texture and character as the scent settles. In the dry down, Mahogany, Amber, Black Violet, Whipped Cream provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/euphoria-for-women-calvin-klien-women-50ml-6aaec971.webp"
   },
   {
     "id": "forbidden-euphoria-for-women-calvin-klien-women",
@@ -911,7 +911,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and woody fragrance that develops from Raspberry, Mandarin Orange into Orchid, Peony, finishing with Patchouli, Musk.",
     "longDescription": "Forbidden Euphoria For Women by Calvin Klien is a fresh, floral, woody fragrance with an elegant feminine character. It opens with Raspberry, Mandarin Orange, Peach Blossom, creating the first bright and expressive impression. The heart develops through Orchid, Peony, Jasmine, adding texture and character as the scent settles. In the dry down, Patchouli, Musk, Cashmere Wood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/forbidden-euphoria-for-women-calvin-klien-women-50ml-9e897143.webp"
   },
   {
     "id": "obsession-for-men-calvin-klien-men",
@@ -951,7 +951,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Cinnamon, Lavender into Myrrh, Nutmeg, finishing with Amber, Vanilla.",
     "longDescription": "OBSESSION For Men by Calvin Klien is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Cinnamon, Lavender, Coriander, Mandarin, creating the first bright and expressive impression. The heart develops through Myrrh, Nutmeg, Carnation, Brazilian Rosewood, adding texture and character as the scent settles. In the dry down, Amber, Vanilla, Sandalwood, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/obsession-for-men-calvin-klien-men-50ml-cc67ac58.webp"
   },
   {
     "id": "reveal-for-women-calvin-klien-women",
@@ -981,7 +981,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A aquatic, spicy, and woody fragrance that develops from Salt, Pink Pepper into Iris, Ambergris, finishing with Cashmeran, Sandalwood.",
     "longDescription": "Reveal For Women by Calvin Klien is a aquatic, spicy, woody fragrance with an elegant feminine character. It opens with Salt, Pink Pepper, Black Pepper, White Pepper, creating the first bright and expressive impression. The heart develops through Iris, Ambergris, adding texture and character as the scent settles. In the dry down, Cashmeran, Sandalwood, Musk, Vetiver provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy aquatic, spicy, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/reveal-for-women-calvin-klien-women-50ml-9e8ca630.webp"
   },
   {
     "id": "reveal-men-calvin-klien-men",
@@ -1012,7 +1012,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A aquatic, spicy, and warm fragrance that develops from Melon, Brandy into Agave, Suede, finishing with Tonka Bean, Amber.",
     "longDescription": "Reveal Men by Calvin Klien is a aquatic, spicy, warm fragrance with a confident masculine character. It opens with Melon, Brandy, Ginger, Mastic, creating the first bright and expressive impression. The heart develops through Agave, Suede, Salt, Clary Sage, adding texture and character as the scent settles. In the dry down, Tonka Bean, Amber, Vetiver provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy aquatic, spicy, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/reveal-men-calvin-klien-men-50ml-fac2e9f3.webp"
   },
   {
     "id": "212-vip-red-black-carolina-herrera-men",
@@ -1038,7 +1038,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A warm fragrance that develops from Absinthe, Anise into Lavender, finishing with Black Vanilla Husk, Musk.",
     "longDescription": "212 VIP Red Black by Carolina Herrera is a warm fragrance with a confident masculine character. It opens with Absinthe, Anise, Fennel, creating the first bright and expressive impression. The heart develops through Lavender, adding texture and character as the scent settles. In the dry down, Black Vanilla Husk, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/212-vip-red-black-carolina-herrera-men-50ml-776fc9b2.webp"
   },
   {
     "id": "ch-central-park-for-men-carolina-herrera-men",
@@ -1064,7 +1064,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and woody fragrance that develops from Ginger, Mandarin Orange into Cedar, Sage, finishing with Amber, Moss.",
     "longDescription": "CH Central Park for Men by Carolina Herrera is a fresh, spicy, woody fragrance with a confident masculine character. It opens with Ginger, Mandarin Orange, creating the first bright and expressive impression. The heart develops through Cedar, Sage, adding texture and character as the scent settles. In the dry down, Amber, Moss provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/ch-central-park-for-men-carolina-herrera-men-50ml-1fae5576.webp"
   },
   {
     "id": "ch-central-park-for-women-carolina-herrera-women",
@@ -1090,7 +1090,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and woody fragrance that develops from Bergamot, Orange Blossom into Jasmine, Tuberose, finishing with Patchouli, Musk.",
     "longDescription": "CH Central Park for Women by Carolina Herrera is a fresh, floral, woody fragrance with an elegant feminine character. It opens with Bergamot, Orange Blossom, creating the first bright and expressive impression. The heart develops through Jasmine, Tuberose, adding texture and character as the scent settles. In the dry down, Patchouli, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/ch-central-park-for-women-carolina-herrera-women-50ml-44bc57f1.webp"
   },
   {
     "id": "ch-kings-carolina-herrera-men",
@@ -1156,7 +1156,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Grass, Bergamot into Woodsy Notes, Nutmeg, finishing with Sugar, Leather.",
     "longDescription": "CH Men by Carolina Herrera is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Grass, Bergamot, Grapefruit, creating the first bright and expressive impression. The heart develops through Woodsy Notes, Nutmeg, Saffron, Violet, adding texture and character as the scent settles. In the dry down, Sugar, Leather, Vanilla, Suede provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/ch-men-carolina-herrera-men-50ml-fa92ab27.webp"
   },
   {
     "id": "ch-men-prive-carolina-herrera-men",
@@ -1187,7 +1187,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and warm fragrance that develops from Whiskey, Grapefruit into Cardamom, Lavender, finishing with Leather, Tonka Bean.",
     "longDescription": "CH Men Prive by Carolina Herrera is a fresh, spicy, warm fragrance with a confident masculine character. It opens with Whiskey, Grapefruit, Pomelo, creating the first bright and expressive impression. The heart develops through Cardamom, Lavender, Sage, Red Thyme, adding texture and character as the scent settles. In the dry down, Leather, Tonka Bean, Benzoin, Woody Notes provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, spicy, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/ch-men-prive-carolina-herrera-men-50ml-35572340.webp"
   },
   {
     "id": "declaration-cartier-men",
@@ -1225,7 +1225,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Bitter Orange, Caraway into Cardamom, Pepper, finishing with Vetiver, Tea.",
     "longDescription": "Declaration by Cartier is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Bitter Orange, Caraway, Birch, Bergamot, creating the first bright and expressive impression. The heart develops through Cardamom, Pepper, Ginger, Juniper, adding texture and character as the scent settles. In the dry down, Vetiver, Tea, Cedar, Leather provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/declaration-cartier-men-50ml-fbf7e631.webp"
   },
   {
     "id": "pasha-de-cartier-cartier-men",
@@ -1256,7 +1256,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and woody fragrance that develops from Lavender, Mint into Coriander, Brazilian Rosewood, finishing with Oakmoss, Sandalwood.",
     "longDescription": "PASHA DE CARTIER by Cartier is a fresh, floral, woody fragrance with a confident masculine character. It opens with Lavender, Mint, Caraway, Anise, creating the first bright and expressive impression. The heart develops through Coriander, Brazilian Rosewood, adding texture and character as the scent settles. In the dry down, Oakmoss, Sandalwood, Patchouli, Labdanum provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/pasha-de-cartier-cartier-men-50ml-a98ee2fb.webp"
   },
   {
     "id": "santos-de-cartier-cartier-men",
@@ -1292,7 +1292,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Lavender, Juniper Berries into Pepper, Nutmeg, finishing with Sandalwood, Patchouli.",
     "longDescription": "Santos De Cartier by Cartier is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Lavender, Juniper Berries, Basil, Bergamot, creating the first bright and expressive impression. The heart develops through Pepper, Nutmeg, Vetiver, Rosemary, adding texture and character as the scent settles. In the dry down, Sandalwood, Patchouli, Leather, Cedar provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/santos-de-cartier-cartier-men-50ml-71de5173.webp"
   },
   {
     "id": "allure-homme-sport-eau-extreme-chanel-men",
@@ -1321,7 +1321,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and warm fragrance that develops from Mandarin Orange, Mint into Pepper, finishing with Tonka Bean, Musk.",
     "longDescription": "Allure Homme Sport Eau Extreme by Chanel is a fresh, spicy, warm fragrance with a confident masculine character. It opens with Mandarin Orange, Mint, Cypress, Sage, creating the first bright and expressive impression. The heart develops through Pepper, adding texture and character as the scent settles. In the dry down, Tonka Bean, Musk, Sandalwood, Cedar provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, spicy, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/allure-homme-sport-eau-extreme-chanel-men-50ml-cf537b24.webp"
   },
   {
     "id": "allure-sport-chanel-men",
@@ -1353,7 +1353,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and spicy fragrance that develops from Orange, Sea Notes into Pepper, Neroli, finishing with Tonka Bean, Vanilla.",
     "longDescription": "ALLURE SPORT by Chanel is a fresh, aquatic, spicy fragrance with a confident masculine character. It opens with Orange, Sea Notes, Aldehydes, Blood Mandarin, creating the first bright and expressive impression. The heart develops through Pepper, Neroli, Cedar, adding texture and character as the scent settles. In the dry down, Tonka Bean, Vanilla, White Musk, Amber provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic, spicy fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/allure-sport-chanel-men-50ml-ebe8faaa.webp"
   },
   {
     "id": "bleu-de-chanel-chanel-men",
@@ -1425,7 +1425,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Coriander, Mandarin Orange into Cloves, Mimosa, finishing with Amber, Sandalwood.",
     "longDescription": "Coco Eau de Parfum by Chanel is a fresh, spicy, floral fragrance with an elegant feminine character. It opens with Coriander, Mandarin Orange, Peach, Jasmine, creating the first bright and expressive impression. The heart develops through Cloves, Mimosa, Orange Blossom, Clover, adding texture and character as the scent settles. In the dry down, Amber, Sandalwood, Tonka Bean, Civet provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/coco-eau-de-parfum-chanel-women-50ml-5792ec1f.webp"
   },
   {
     "id": "coco-mademoiselle-chanel-women",
@@ -1459,7 +1459,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and warm fragrance that develops from Orange, Mandarin Orange into Turkish Rose, Jasmine, finishing with Patchouli, White Musk.",
     "longDescription": "Coco Mademoiselle by Chanel is a fresh, floral, warm fragrance with an elegant feminine character. It opens with Orange, Mandarin Orange, Bergamot, Orange Blossom, creating the first bright and expressive impression. The heart develops through Turkish Rose, Jasmine, Mimosa, Ylang-Ylang, adding texture and character as the scent settles. In the dry down, Patchouli, White Musk, Vanilla, Vetiver provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, floral, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/coco-mademoiselle-chanel-women-50ml-713fa8c9.webp"
   },
   {
     "id": "coco-mademoiselle-intense-chanel-women",
@@ -1490,7 +1490,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and warm fragrance that develops from Sicilian Orange, Calabrian Bergamot into Rose, Fruity Notes, finishing with Madagascar Vanilla, Patchouli.",
     "longDescription": "Coco Mademoiselle Intense by Chanel is a fresh, floral, warm fragrance with an elegant feminine character. It opens with Sicilian Orange, Calabrian Bergamot, Lemon, creating the first bright and expressive impression. The heart develops through Rose, Fruity Notes, Jasmine, adding texture and character as the scent settles. In the dry down, Madagascar Vanilla, Patchouli, Tonka Bean, White Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, floral, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/coco-mademoiselle-intense-chanel-women-50ml-c7d486b7.webp"
   },
   {
     "id": "coco-noir-chanel-women",
@@ -1526,7 +1526,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Grapefruit, Bergamot into Rose, Geranium, finishing with Patchouli, Sandalwood.",
     "longDescription": "Coco Noir by Chanel is a fresh, spicy, floral fragrance with an elegant feminine character. It opens with Grapefruit, Bergamot, Orange, creating the first bright and expressive impression. The heart develops through Rose, Geranium, Jasmine, Narcissus, adding texture and character as the scent settles. In the dry down, Patchouli, Sandalwood, Olibanum, Tonka Bean provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/coco-noir-chanel-women-50ml-edde9361.webp"
   },
   {
     "id": "n-5-chanel-women",
@@ -1564,7 +1564,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and warm fragrance that develops from Aldehydes, Ylang-Ylang into Iris, Jasmine, finishing with Civet, Sandalwood.",
     "longDescription": "N°5 by Chanel is a fresh, floral, warm fragrance with an elegant feminine character. It opens with Aldehydes, Ylang-Ylang, Neroli, Bergamot, creating the first bright and expressive impression. The heart develops through Iris, Jasmine, Rose, Orris Root, adding texture and character as the scent settles. In the dry down, Civet, Sandalwood, Amber, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, floral, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/n-5-chanel-women-50ml-8e085bbb.webp"
   },
   {
     "id": "no-19-eau-de-parfum-chanel-women",
@@ -1597,7 +1597,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and woody fragrance that develops from Galbanum, Bergamot into Iris, Rose, finishing with Oakmoss, Vetiver.",
     "longDescription": "NO 19 Eau de Parfum by Chanel is a fresh, floral, woody fragrance with an elegant feminine character. It opens with Galbanum, Bergamot, Neroli, creating the first bright and expressive impression. The heart develops through Iris, Rose, Narcissus, Lily-of-the-Valley, adding texture and character as the scent settles. In the dry down, Oakmoss, Vetiver, Leather, Sandalwood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/no-19-eau-de-parfum-chanel-women-50ml-398eb017.webp"
   },
   {
     "id": "musk-malaki-chopard-unisex",
@@ -1683,7 +1683,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh and floral fragrance that develops from Orange, Blood Grapefruit into Lily-of-the-Valley, Freesia, finishing with Mimosa, Lily.",
     "longDescription": "Clinique Happy by Clinique is a fresh, floral fragrance with an elegant feminine character. It opens with Orange, Blood Grapefruit, Indian Mandarin, Bergamot, creating the first bright and expressive impression. The heart develops through Lily-of-the-Valley, Freesia, Orchid, Rose, adding texture and character as the scent settles. In the dry down, Mimosa, Lily, Magnolia, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/clinique-happy-clinique-women-50ml-16452456.webp"
   },
   {
     "id": "x-for-men-clive-christian-men",
@@ -1715,7 +1715,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Rhubarb, Pineapple into Iris, Jasmine, finishing with Cinnamon, Oakmoss.",
     "longDescription": "X For Men by Clive Christian is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Rhubarb, Pineapple, Bergamot, creating the first bright and expressive impression. The heart develops through Iris, Jasmine, Paprika, adding texture and character as the scent settles. In the dry down, Cinnamon, Oakmoss, Amber, Vetiver provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/x-for-men-clive-christian-men-50ml-0e5289f7.webp"
   },
   {
     "id": "aventus-creed-creed-men",
@@ -1783,7 +1783,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Green Apple, Bergamot into Musk, Rose, finishing with Black Currant, Peach.",
     "longDescription": "Aventus for Her by Creed is a fresh, spicy, floral fragrance with an elegant feminine character. It opens with Green Apple, Bergamot, Lemon, Patchouli, creating the first bright and expressive impression. The heart develops through Musk, Rose, Sandalwood, Styrax, adding texture and character as the scent settles. In the dry down, Black Currant, Peach, Amber, Lilac provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/aventus-for-her-creed-women-50ml-b20f0a94.webp"
   },
   {
     "id": "millesime-imperial-creed-unisex",
@@ -1876,7 +1876,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A aquatic, floral, and woody fragrance that develops from Sea Water, Lavender into Sandalwood, Neroli, finishing with Musk, Tobacco.",
     "longDescription": "Cool Water by Davidoff is a aquatic, floral, woody fragrance with a confident masculine character. It opens with Sea Water, Lavender, Mint, Green Notes, creating the first bright and expressive impression. The heart develops through Sandalwood, Neroli, Geranium, Jasmine, adding texture and character as the scent settles. In the dry down, Musk, Tobacco, Oakmoss, Cedar provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy aquatic, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/cool-water-davidoff-50ml-7e0984a4.webp"
   },
   {
     "id": "cool-water-davidoff-women",
@@ -1918,7 +1918,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and floral fragrance that develops from Melon, Lotus into Water Lily, Lily-of-the-Valley, finishing with Musk, Vetiver.",
     "longDescription": "Cool Water by Davidoff is a fresh, aquatic, floral fragrance with an elegant feminine character. It opens with Melon, Lotus, Lemon, Pineapple, creating the first bright and expressive impression. The heart develops through Water Lily, Lily-of-the-Valley, Jasmine, Honey, adding texture and character as the scent settles. In the dry down, Musk, Vetiver, Raspberry, Blackberry provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/cool-water-davidoff-50ml-7e0984a4.webp"
   },
   {
     "id": "fahrenheit-dior-men",
@@ -1985,7 +1985,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A floral, woody, and deep fragrance that develops from Myrrh, Incense into Violet, finishing with Agarwood, Leather.",
     "longDescription": "Fahrenheit Absolute by Dior is a floral, woody, deep fragrance with a confident masculine character. It opens with Myrrh, Incense, creating the first bright and expressive impression. The heart develops through Violet, adding texture and character as the scent settles. In the dry down, Agarwood, Leather provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy floral, woody, deep fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/fahrenheit-absolute-dior-men-50ml-e4780d43.webp"
   },
   {
     "id": "fahrenheit-summer-dior-men",
@@ -2013,7 +2013,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Bergamot, Mandarin Orange into Violet Leaf, Nutmeg, finishing with Vetiver, Cedar.",
     "longDescription": "Fahrenheit Summer by Dior is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Bergamot, Mandarin Orange, Grapefruit, creating the first bright and expressive impression. The heart develops through Violet Leaf, Nutmeg, adding texture and character as the scent settles. In the dry down, Vetiver, Cedar, Patchouli provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/fahrenheit-summer-dior-men-50ml-362ed786.webp"
   },
   {
     "id": "j-adore-dior-women",
@@ -2045,7 +2045,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and warm fragrance that develops from Pear, Melon into Jasmine, Lily-of-the-Valley, finishing with Vanilla, Musk.",
     "longDescription": "J’adore by Dior is a luminous floral-fruity fragrance that blends modern elegance with classic femininity. It opens with pear, melon, mandarin and bergamot for a fresh shimmering start. The heart blossoms with jasmine, lily-of-the-valley, tuberose, rose and orchid bringing rich floral sensuality. At the base, vanilla, musk, and cedar add warmth and depth, making it a soft yet powerful signature scent.\n\nPerfect for:\n\nDay or evening wear when you want something elegant and feminine\nWeddings, special occasions or elevated everyday style\nThose who love soft florals with fresh fruits and a gentle warm dry-down",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/j-adore-dior-women-50ml-6dbd5da5.webp"
   },
   {
     "id": "x-dior-men",
@@ -2073,7 +2073,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and woody fragrance that develops from Bergamot, Mandarin Orange into Iris, Cedar, finishing with Vetiver, Musk.",
     "longDescription": "X by Dior is a fresh, spicy, woody fragrance with a confident masculine character. It opens with Bergamot, Mandarin Orange, creating the first bright and expressive impression. The heart develops through Iris, Cedar, Pepper, adding texture and character as the scent settles. In the dry down, Vetiver, Musk, Amber provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/x-dior-men-50ml-c77ae246.webp"
   },
   {
     "id": "dolce-and-gabbana-pour-femme-dolce-and-gabbana-men",
@@ -2102,7 +2102,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and warm fragrance that develops from Neroli, Raspberry into Orange Blossom, Jasmine, finishing with Marshmallow, Vanilla.",
     "longDescription": "Dolce & Gabbana Pour Femme by Dolce & Gabbana is a fresh, floral, warm fragrance with a confident masculine character. It opens with Neroli, Raspberry, Mandarin Orange, creating the first bright and expressive impression. The heart develops through Orange Blossom, Jasmine, adding texture and character as the scent settles. In the dry down, Marshmallow, Vanilla, Sandalwood, Heliotrope provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, floral, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/dolce-and-gabbana-pour-femme-dolce-and-gabbana-men-50ml-79955aa1.webp"
   },
   {
     "id": "dolce-and-gabbana-pour-femme-intense-dolce-and-gabbana-women",
@@ -2128,7 +2128,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and warm fragrance that develops from Neroli, Green Mandarin into Orange Blossom, Tuberose, finishing with Marshmallow, Sandalwood.",
     "longDescription": "Dolce & Gabbana Pour Femme Intense by Dolce & Gabbana is a fresh, floral, warm fragrance with an elegant feminine character. It opens with Neroli, Green Mandarin, creating the first bright and expressive impression. The heart develops through Orange Blossom, Tuberose, adding texture and character as the scent settles. In the dry down, Marshmallow, Sandalwood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, floral, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/dolce-and-gabbana-pour-femme-intense-dolce-and-gabbana-women-50ml-10aba723.webp"
   },
   {
     "id": "dolce-and-gabbana-pour-homme-dolce-and-gabbana-men",
@@ -2158,7 +2158,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and warm fragrance that develops from Citruses, Bergamot into Lavender, Sage, finishing with Tobacco, Tonka Bean.",
     "longDescription": "Dolce & Gabbana Pour Homme by Dolce & Gabbana is a fresh, spicy, warm fragrance with a confident masculine character. It opens with Citruses, Bergamot, Neroli, Mandarin Orange, creating the first bright and expressive impression. The heart develops through Lavender, Sage, Pepper, adding texture and character as the scent settles. In the dry down, Tobacco, Tonka Bean, Cedar provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, spicy, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/dolce-and-gabbana-pour-homme-dolce-and-gabbana-men-50ml-bcf65178.webp"
   },
   {
     "id": "intenso-dolce-and-gabbana-men",
@@ -2193,7 +2193,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A aquatic, woody, and deep fragrance that develops from Water Notes, Basil into Tobacco, Hay, finishing with Sandalwood, Cypress.",
     "longDescription": "Intenso by Dolce & Gabbana is a aquatic, woody, deep fragrance with a confident masculine character. It opens with Water Notes, Basil, Lavender, Geranium, creating the first bright and expressive impression. The heart develops through Tobacco, Hay, Clary Sage, Moepel Accord, adding texture and character as the scent settles. In the dry down, Sandalwood, Cypress, Musk, Amber provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy aquatic, woody, deep fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/intenso-dolce-and-gabbana-men-50ml-32233faa.webp"
   },
   {
     "id": "k-by-dolce-and-gabbana-dolce-and-gabbana-men",
@@ -2224,7 +2224,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh and woody fragrance that develops from Juniper Berries, Citruses into Pimento, Lavender, finishing with Vetiver, Cedar.",
     "longDescription": "K By Dolce & Gabbana by Dolce & Gabbana is a fresh, woody fragrance with a confident masculine character. It opens with Juniper Berries, Citruses, Blood Orange, Sicilian Lemon, creating the first bright and expressive impression. The heart develops through Pimento, Lavender, Clary Sage, Geranium, adding texture and character as the scent settles. In the dry down, Vetiver, Cedar, Patchouli provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/k-by-dolce-and-gabbana-dolce-and-gabbana-men-50ml-a2a4b760.webp"
   },
   {
     "id": "light-blue-pour-homme-dolce-and-gabbana-men",
@@ -2254,7 +2254,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Grapefruit, Bergamot into Pepper, Rosemary, finishing with Musk, Incense.",
     "longDescription": "Light Blue Pour Homme by Dolce & Gabbana is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Grapefruit, Bergamot, Sicilian Mandarin, Juniper, creating the first bright and expressive impression. The heart develops through Pepper, Rosemary, Brazilian Rosewood, adding texture and character as the scent settles. In the dry down, Musk, Incense, Oakmoss provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/light-blue-pour-homme-dolce-and-gabbana-men-50ml-73b9137a.webp"
   },
   {
     "id": "the-one-dolce-and-gabbana-men",
@@ -2312,7 +2312,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Grapefruit, Coriander into Ginger, Cardamom, finishing with Amber, Tobacco.",
     "longDescription": "The One For Men by Dolce & Gabbana is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Grapefruit, Coriander, Basil, creating the first bright and expressive impression. The heart develops through Ginger, Cardamom, Orange Blossom, adding texture and character as the scent settles. In the dry down, Amber, Tobacco, Cedar provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/the-one-for-men-dolce-and-gabbana-men-50ml-2c2fc69c.webp"
   },
   {
     "id": "the-one-for-men-intense-dolce-and-gabbana-men",
@@ -2343,7 +2343,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy, woody, and deep fragrance that develops from Cardamom, Neroli into Cashmeran, Benzoin, finishing with Leather, Neroli.",
     "longDescription": "The One For Men Intense by Dolce & Gabbana is a spicy, woody, deep fragrance with a confident masculine character. It opens with Cardamom, Neroli, Cypress, creating the first bright and expressive impression. The heart develops through Cashmeran, Benzoin, Neroli, Clary Sage, adding texture and character as the scent settles. In the dry down, Leather, Neroli, Labdanum, Patchouli provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy spicy, woody, deep fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/the-one-for-men-intense-dolce-and-gabbana-men-50ml-79651c73.webp"
   },
   {
     "id": "icon-absolute-dunhill-men",
@@ -2371,7 +2371,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Sicilian Bergamot, Black Pepper into Saffron, Black Rose, finishing with Tobacco Leaf, Tuscan Leather.",
     "longDescription": "Icon Absolute by Dunhill is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Sicilian Bergamot, Black Pepper, creating the first bright and expressive impression. The heart develops through Saffron, Black Rose, Jasmine, adding texture and character as the scent settles. In the dry down, Tobacco Leaf, Tuscan Leather, Agarwood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/icon-absolute-dunhill-men-50ml-cee4da4b.webp"
   },
   {
     "id": "white-diamonds-elizabeth-taylor-women",
@@ -2406,7 +2406,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and woody fragrance that develops from Aldehydes, Lily into Egyptian Tuberose, Jasmine, finishing with Amber, Musk.",
     "longDescription": "White Diamonds by Elizabeth Taylor is a timeless floral-aldehyde fragrance that evokes the elegance of Hollywood’s golden era. It opens with crisp aldehydes, bergamot, orange and neroli that sparkle like champagne. The heart blooms with lush white florals — lily, Egyptian tuberose, jasmine, ylang-ylang and narcissus — capturing a classic feminine allure. The base settles into warm woods, amber, musk, oakmoss and patchouli for a refined and lasting finish.\n\nPerfect for:\n\nEvenings, formal occasions, or elegant nights out\nWhen you want to feel glamorous and make a statement\nThose who appreciate bold white florals, vintage sophistication, and a fragrance with presence",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/white-diamonds-elizabeth-taylor-women-50ml-1a0f3d1e.webp"
   },
   {
     "id": "pleasure-intense-estee-lauder-women",
@@ -2438,7 +2438,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A floral, warm, and deep fragrance that develops from Green Lily, Peony into Lily, Jasmine, finishing with Maple, Benzoin.",
     "longDescription": "Pleasure Intense by Estee Lauder is a floral, warm, deep fragrance with an elegant feminine character. It opens with Green Lily, Peony, Ylang-Ylang, Cassis, creating the first bright and expressive impression. The heart develops through Lily, Jasmine, Tiare Flower, Moroccan Rose, adding texture and character as the scent settles. In the dry down, Maple, Benzoin, Vanilla, Styrax provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy floral, warm, deep fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/pleasure-intense-estee-lauder-women-50ml-a1ae456c.webp"
   },
   {
     "id": "clear-day-etienne-aigner-women",
@@ -2467,7 +2467,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and woody fragrance that develops from Aldehydes, Citrus Notes into Floral Notes, Lily-of-the-Valley, finishing with Musk, Sandalwood.",
     "longDescription": "Clear Day by Etienne Aigner is a fresh, floral, woody fragrance with an elegant feminine character. It opens with Aldehydes, Citrus Notes, Green Notes, creating the first bright and expressive impression. The heart develops through Floral Notes, Lily-of-the-Valley, Jasmine, adding texture and character as the scent settles. In the dry down, Musk, Sandalwood, Cedar provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/clear-day-etienne-aigner-women-50ml-83130d0c.webp"
   },
   {
     "id": "berries-frais-monde-unisex",
@@ -2496,7 +2496,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and warm fragrance that develops from Red Berries, Black Currant into Raspberry, Rose, finishing with Musk, Vanilla.",
     "longDescription": "Berries by Frais Monde is a fresh, floral, warm fragrance with a versatile, genderless character. It opens with Red Berries, Black Currant, Citrus Notes, creating the first bright and expressive impression. The heart develops through Raspberry, Rose, Violet, adding texture and character as the scent settles. In the dry down, Musk, Vanilla, Woody Notes provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, floral, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/berries-frais-monde-unisex-50ml-70ed86aa.webp"
   },
   {
     "id": "acqua-di-gio-absolu-giorgio-armani-men",
@@ -2529,7 +2529,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and floral fragrance that develops from Sea Notes, Pear into Lavender, Geranium, finishing with Amberwood, Patchouli.",
     "longDescription": "Acqua di Giò Absolu by Giorgio Armani is a fresh, aquatic, floral fragrance with a confident masculine character. It opens with Sea Notes, Pear, Lemon, Bergamot, creating the first bright and expressive impression. The heart develops through Lavender, Geranium, Rosemary, adding texture and character as the scent settles. In the dry down, Amberwood, Patchouli, Labdanum, Tonka Bean provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/acqua-di-gio-absolu-giorgio-armani-men-50ml-1b873a17.webp"
   },
   {
     "id": "acqua-di-gio-absolu-instinct-giorgio-armani-men",
@@ -2556,7 +2556,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and woody fragrance that develops from Sea Notes, Lemon into Seaweed, Patchouli, finishing with Amberwood, Ebony Wood.",
     "longDescription": "Acqua di Giò Absolu Instinct by Giorgio Armani is a fresh, aquatic, woody fragrance with a confident masculine character. It opens with Sea Notes, Lemon, Bergamot, creating the first bright and expressive impression. The heart develops through Seaweed, Patchouli, adding texture and character as the scent settles. In the dry down, Amberwood, Ebony Wood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/acqua-di-gio-absolu-instinct-giorgio-armani-men-50ml-7c232a00.webp"
   },
   {
     "id": "acqua-di-gio-absolute-instinct-giorgio-armani-men",
@@ -2583,7 +2583,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and woody fragrance that develops from Sea Notes, Lemon into Seaweed, Patchouli, finishing with Amberwood, Ebony Wood.",
     "longDescription": "Acqua di Gio Absolute Instinct by Giorgio Armani is a fresh, aquatic, woody fragrance with a confident masculine character. It opens with Sea Notes, Lemon, Bergamot, creating the first bright and expressive impression. The heart develops through Seaweed, Patchouli, adding texture and character as the scent settles. In the dry down, Amberwood, Ebony Wood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/acqua-di-gio-absolute-instinct-giorgio-armani-men-50ml-a2a4100b.webp"
   },
   {
     "id": "acqua-di-gio-profondo-giorgio-armani-men",
@@ -2615,7 +2615,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and floral fragrance that develops from Sea Notes, Aquozone into Rosemary, Lavender, finishing with Mineral Notes, Musk.",
     "longDescription": "Acqua Di Gio Profondo by Giorgio Armani is a fresh, aquatic, floral fragrance with a confident masculine character. It opens with Sea Notes, Aquozone, Bergamot, Green Mandarin, creating the first bright and expressive impression. The heart develops through Rosemary, Lavender, Cypress, Mastic, adding texture and character as the scent settles. In the dry down, Mineral Notes, Musk, Patchouli, Amber provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/acqua-di-gio-profondo-giorgio-armani-men-50ml-7226e528.webp"
   },
   {
     "id": "acqua-di-gio-profondo-lights-giorgio-armani-men",
@@ -2644,7 +2644,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and spicy fragrance that develops from Marine Notes, Green Mandarin into Lavender, Cypress, finishing with Patchouli, Cedar.",
     "longDescription": "Acqua di Giò Profondo Lights by Giorgio Armani is a fresh, aquatic, spicy fragrance with a confident masculine character. It opens with Marine Notes, Green Mandarin, Cardamom, creating the first bright and expressive impression. The heart develops through Lavender, Cypress, Mastic, adding texture and character as the scent settles. In the dry down, Patchouli, Cedar, Vetiver provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic, spicy fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/acqua-di-gio-profondo-lights-giorgio-armani-men-50ml-9016a4d1.webp"
   },
   {
     "id": "acqua-di-gio-profumo-giorgio-armani-men",
@@ -2671,7 +2671,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and floral fragrance that develops from Sea Notes, Bergamot into Rosemary, Sage, finishing with Incense, Patchouli.",
     "longDescription": "Acqua di Giò Profumo by Giorgio Armani is a fresh, aquatic, floral fragrance with a confident masculine character. It opens with Sea Notes, Bergamot, creating the first bright and expressive impression. The heart develops through Rosemary, Sage, Geranium, adding texture and character as the scent settles. In the dry down, Incense, Patchouli provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/acqua-di-gio-profumo-giorgio-armani-men-50ml-4260255e.webp"
   },
   {
     "id": "acqua-di-gioia-essenza-giorgio-armani-women",
@@ -2699,7 +2699,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and spicy fragrance that develops from Mint, Lemon into Water Jasmine, Peony, finishing with Brown Sugar, Cashmeran.",
     "longDescription": "Acqua di Gioia Essenza by Giorgio Armani is a fresh, aquatic, spicy fragrance with an elegant feminine character. It opens with Mint, Lemon, Pink Pepper, creating the first bright and expressive impression. The heart develops through Water Jasmine, Peony, adding texture and character as the scent settles. In the dry down, Brown Sugar, Cashmeran, Cedar provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic, spicy fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/acqua-di-gioia-essenza-giorgio-armani-women-50ml-60230065.webp"
   },
   {
     "id": "aqua-di-gio-giorgio-armani-men",
@@ -2769,7 +2769,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Bergamot, Mandarin Orange into Coriander, Carnation, finishing with Oakmoss, Patchouli.",
     "longDescription": "Armani Eau Pour Homme by Giorgio Armani is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Bergamot, Mandarin Orange, Lemon, Petitgrain, creating the first bright and expressive impression. The heart develops through Coriander, Carnation, Cinnamon, Jasmine, adding texture and character as the scent settles. In the dry down, Oakmoss, Patchouli, Cedar, Vetiver provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/armani-eau-pour-homme-giorgio-armani-men-50ml-5eb00fd5.webp"
   },
   {
     "id": "stronger-with-you-leather-giorgio-armani-men",
@@ -2798,7 +2798,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy, warm, and woody fragrance that develops from Chestnut, Spices into Lavender, Sage, finishing with Leather, Vanilla.",
     "longDescription": "Stronger With You Leather by Giorgio Armani is a spicy, warm, woody fragrance with a confident masculine character. It opens with Chestnut, Spices, Elemi, creating the first bright and expressive impression. The heart develops through Lavender, Sage, adding texture and character as the scent settles. In the dry down, Leather, Vanilla, Guaiac Wood, Agarwood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy spicy, warm, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/stronger-with-you-leather-giorgio-armani-men-50ml-2d364b9b.webp"
   },
   {
     "id": "flora-by-gucci-gucci-women",
@@ -2826,7 +2826,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and woody fragrance that develops from Mandarin, Pear into Rose, Osmanthus, finishing with Patchouli, Sandalwood.",
     "longDescription": "Flora by Gucci is a radiant floral fragrance that combines delicate petals, fresh citrus, and soft woods to create a feminine and elegant signature. Its opening sparkles with vibrant citrus and peony, the heart blooms with rose and osmanthus, and the base warms with sandalwood, patchouli, and musk.\n\nPerfect for:\n\nDaytime wear, especially in spring/summer\nRomantic occasions or everyday elegance\nAnyone who loves soft florals with gentle wood undertones",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/flora-by-gucci-gucci-women-50ml-244d3d00.webp"
   },
   {
     "id": "gucci-by-gucci-gucci-women",
@@ -2852,7 +2852,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A warm and woody fragrance that develops from Guava, Pear into Tiare Flower, finishing with Patchouli, Honey.",
     "longDescription": "GUCCI BY GUCCI by Gucci is a warm, woody fragrance with an elegant feminine character. It opens with Guava, Pear, creating the first bright and expressive impression. The heart develops through Tiare Flower, adding texture and character as the scent settles. In the dry down, Patchouli, Honey, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy warm, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/gucci-by-gucci-gucci-women-50ml-6cabdee2.webp"
   },
   {
     "id": "gucci-guilty-black-pour-homme-gucci-men",
@@ -2879,7 +2879,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and woody fragrance that develops from Lavender, Green Coriander into Green Notes, Orange Blossom, finishing with Cedar, Patchouli.",
     "longDescription": "Gucci Guilty Black Pour Homme by Gucci is a fresh, floral, woody fragrance with a confident masculine character. It opens with Lavender, Green Coriander, creating the first bright and expressive impression. The heart develops through Green Notes, Orange Blossom, Neroli, adding texture and character as the scent settles. In the dry down, Cedar, Patchouli provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/gucci-guilty-black-pour-homme-gucci-men-50ml-5849814c.webp"
   },
   {
     "id": "gucci-guilty-pour-homme-gucci-men",
@@ -2905,7 +2905,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, warm, and woody fragrance that develops from Lavender, Amalfi Lemon into African Orange Flower, finishing with Virginia Cedar, Patchouli.",
     "longDescription": "Gucci Guilty Pour Homme by Gucci is a fresh, warm, woody fragrance with a confident masculine character. It opens with Lavender, Amalfi Lemon, creating the first bright and expressive impression. The heart develops through African Orange Flower, adding texture and character as the scent settles. In the dry down, Virginia Cedar, Patchouli, Vanilla provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, warm, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/gucci-guilty-pour-homme-gucci-men-50ml-5f105913.webp"
   },
   {
     "id": "intense-oud-gucci-unisex",
@@ -2936,7 +2936,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Frankincense, Raspberry into Damask Rose, Orange Blossom, finishing with Oud (Agarwood), Leather.",
     "longDescription": "Intense Oud by Gucci is a deep, luxurious fragrance built around oud, with dark woods, incense and rich fruits giving it an opulent, mysterious character. It opens with frankincense, saffron, raspberry and pear, flows into a heart of Damask rose, orange blossom and musk, and settles into a base of agarwood (oud), leather, patchouli and ambergris.\n\nPerfect for:\n\nEvening wear or cooler weather when you want something bold and statement-making\nFormal occasions or nights out where you want to leave a strong impression\nThose who appreciate rich oud blends with leather, incense and dark fruit accents",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/intense-oud-gucci-unisex-50ml-eda07b6b.webp"
   },
   {
     "id": "bloom-guci-women",
@@ -2959,7 +2959,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A floral fragrance that develops from Jasmine into Tuberose, finishing with Rangoon Creeper.",
     "longDescription": "Bloom by Guci is a floral fragrance with an elegant feminine character. It opens with Jasmine, creating the first bright and expressive impression. The heart develops through Tuberose, adding texture and character as the scent settles. In the dry down, Rangoon Creeper provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/bloom-guci-women-50ml-0859eb24.webp"
   },
   {
     "id": "drakkar-essence-guy-larche-men",
@@ -2985,7 +2985,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh and warm fragrance that develops from Mint, Grapefruit into Lavender, Sage, finishing with Musk, Tonka Bean.",
     "longDescription": "Drakkar Essence by Guy Larche is a fresh, warm fragrance with a confident masculine character. It opens with Mint, Grapefruit, creating the first bright and expressive impression. The heart develops through Lavender, Sage, adding texture and character as the scent settles. In the dry down, Musk, Tonka Bean provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/drakkar-essence-guy-larche-men-50ml-ad2a991f.webp"
   },
   {
     "id": "drakkar-noir-guy-larche-men",
@@ -3029,7 +3029,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Lavender, Lemon into Juniper, Coriander, finishing with Oakmoss, Leather.",
     "longDescription": "Drakkar Noir by Guy Larche is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Lavender, Lemon, Bergamot, Rosemary, creating the first bright and expressive impression. The heart develops through Juniper, Coriander, Cinnamon, Carnation, adding texture and character as the scent settles. In the dry down, Oakmoss, Leather, Fir, Pine Needles provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/drakkar-noir-guy-larche-men-50ml-0e873aa3.webp"
   },
   {
     "id": "h24-hermes-men",
@@ -3053,7 +3053,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A floral and woody fragrance that develops from Clary Sage into Narcissus, finishing with Rosewood, Sclarene.",
     "longDescription": "H24 by Hermes is a floral, woody fragrance with a confident masculine character. It opens with Clary Sage, creating the first bright and expressive impression. The heart develops through Narcissus, adding texture and character as the scent settles. In the dry down, Rosewood, Sclarene provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/h24-hermes-men-50ml-ae67fd0c.webp"
   },
   {
     "id": "terre-d-hermes-hermes-men",
@@ -3081,7 +3081,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and woody fragrance that develops from Orange, Grapefruit into Pepper, Pelargonium, finishing with Vetiver, Cedar.",
     "longDescription": "Terre D'Hermes by Hermes is a fresh, spicy, woody fragrance with a confident masculine character. It opens with Orange, Grapefruit, creating the first bright and expressive impression. The heart develops through Pepper, Pelargonium, adding texture and character as the scent settles. In the dry down, Vetiver, Cedar, Patchouli, Benzoin provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/terre-d-hermes-hermes-men-50ml-42a07ded.webp"
   },
   {
     "id": "boss-bottled-unlimited-hugo-boss-men",
@@ -3110,7 +3110,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Mint, Grapefruit into Pineapple, Cinnamon, finishing with Labdanum, Sandalwood.",
     "longDescription": "Boss Bottled Unlimited by Hugo Boss is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Mint, Grapefruit, Violet Leaf, creating the first bright and expressive impression. The heart develops through Pineapple, Cinnamon, Rose, adding texture and character as the scent settles. In the dry down, Labdanum, Sandalwood, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/boss-bottled-unlimited-hugo-boss-men-50ml-5435e451.webp"
   },
   {
     "id": "boss-number-one-hugo-boss-men",
@@ -3154,7 +3154,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Artemisia, Juniper into Honey, Lavender, finishing with Tobacco, Oakmoss.",
     "longDescription": "Boss Number One by Hugo Boss is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Artemisia, Juniper, Bergamot, Lemon, creating the first bright and expressive impression. The heart develops through Honey, Lavender, Rose, Jasmine, adding texture and character as the scent settles. In the dry down, Tobacco, Oakmoss, Patchouli, Sandalwood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/boss-number-one-hugo-boss-men-50ml-6da7143a.webp"
   },
   {
     "id": "boss-selection-hugo-boss-men",
@@ -3184,7 +3184,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and woody fragrance that develops from Pink Pepper, Grapefruit into Star Anise, Cedar Needles, finishing with Musk, Vetiver.",
     "longDescription": "Boss Selection by Hugo Boss is a fresh, spicy, woody fragrance with a confident masculine character. It opens with Pink Pepper, Grapefruit, Mandarin Orange, Bergamot, creating the first bright and expressive impression. The heart develops through Star Anise, Cedar Needles, Geranium, adding texture and character as the scent settles. In the dry down, Musk, Vetiver, Patchouli provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/boss-selection-hugo-boss-men-50ml-200595e3.webp"
   },
   {
     "id": "bottled-hugo-boss-men",
@@ -3218,7 +3218,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and warm fragrance that develops from Apple, Plum into Cinnamon, Mahogany, finishing with Vanilla, Sandalwood.",
     "longDescription": "Bottled by Hugo Boss is a fresh, spicy, warm fragrance with a confident masculine character. It opens with Apple, Plum, Lemon, Bergamot, creating the first bright and expressive impression. The heart develops through Cinnamon, Mahogany, Carnation, adding texture and character as the scent settles. In the dry down, Vanilla, Sandalwood, Cedar, Vetiver provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, spicy, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/bottled-hugo-boss-men-50ml-f9038f73.webp"
   },
   {
     "id": "bottled-intense-hugo-boss-men",
@@ -3250,7 +3250,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Apple, Orange Blossom into Cinnamon, Cloves, finishing with Vanilla, Sandalwood.",
     "longDescription": "Bottled Intense by Hugo Boss is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Apple, Orange Blossom, creating the first bright and expressive impression. The heart develops through Cinnamon, Cloves, Geranium, Lavender, adding texture and character as the scent settles. In the dry down, Vanilla, Sandalwood, Cedar, Vetiver provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/bottled-intense-hugo-boss-men-50ml-19542961.webp"
   },
   {
     "id": "bottled-night-hugo-boss-men",
@@ -3275,7 +3275,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A floral and woody fragrance that develops from Lavender, Birch into Violet, finishing with Woody Notes, Musk.",
     "longDescription": "Bottled Night by Hugo Boss is a floral, woody fragrance with a confident masculine character. It opens with Lavender, Birch, creating the first bright and expressive impression. The heart develops through Violet, adding texture and character as the scent settles. In the dry down, Woody Notes, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/bottled-night-hugo-boss-men-50ml-91957977.webp"
   },
   {
     "id": "hugo-extreme-hugo-boss-men",
@@ -3301,7 +3301,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A woody fragrance that develops from Green Apple into Lavender, Sage, finishing with Balsam Fir, Cedar.",
     "longDescription": "Hugo Extreme by Hugo Boss is a woody fragrance with a confident masculine character. It opens with Green Apple, creating the first bright and expressive impression. The heart develops through Lavender, Sage, Geranium, adding texture and character as the scent settles. In the dry down, Balsam Fir, Cedar provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/hugo-extreme-hugo-boss-men-50ml-d3682c28.webp"
   },
   {
     "id": "hugo-iced-hugo-boss-men",
@@ -3326,7 +3326,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh and woody fragrance that develops from Mint, Tea into Bitter Orange, Juniper, finishing with Vetiver.",
     "longDescription": "Hugo Iced by Hugo Boss is a fresh, woody fragrance with a confident masculine character. It opens with Mint, Tea, creating the first bright and expressive impression. The heart develops through Bitter Orange, Juniper, adding texture and character as the scent settles. In the dry down, Vetiver provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/hugo-iced-hugo-boss-men-50ml-2a2b0162.webp"
   },
   {
     "id": "hugo-reversed-hugo-boss-men",
@@ -3350,7 +3350,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and woody fragrance that develops from Grapefruit, Calabrian Bergamot into Rosemary, finishing with Haitian Vetiver.",
     "longDescription": "Hugo Reversed by Hugo Boss is a fresh, floral, woody fragrance with a confident masculine character. It opens with Grapefruit, Calabrian Bergamot, creating the first bright and expressive impression. The heart develops through Rosemary, adding texture and character as the scent settles. In the dry down, Haitian Vetiver provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/hugo-reversed-hugo-boss-men-50ml-6682a675.webp"
   },
   {
     "id": "the-scent-absolute-hugo-boss-men",
@@ -3374,7 +3374,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy and woody fragrance that develops from Ginger into Maninka, Mondia Root, finishing with Vetiver.",
     "longDescription": "The Scent Absolute by Hugo Boss is a spicy, woody fragrance with a confident masculine character. It opens with Ginger, creating the first bright and expressive impression. The heart develops through Maninka, Mondia Root, adding texture and character as the scent settles. In the dry down, Vetiver provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy spicy, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/the-scent-absolute-hugo-boss-men-50ml-1382464b.webp"
   },
   {
     "id": "the-scent-absolute-for-her-hugo-boss-women",
@@ -3398,7 +3398,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A warm and woody fragrance that develops from Honeyed Peach into Coffee, finishing with Vanilla, Vetiver.",
     "longDescription": "The Scent Absolute For Her by Hugo Boss is a warm, woody fragrance with an elegant feminine character. It opens with Honeyed Peach, creating the first bright and expressive impression. The heart develops through Coffee, adding texture and character as the scent settles. In the dry down, Vanilla, Vetiver provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy warm, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/the-scent-absolute-for-her-hugo-boss-women-50ml-1b90e750.webp"
   },
   {
     "id": "the-scent-private-accord-hugo-boss-men",
@@ -3425,7 +3425,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and warm fragrance that develops from Ginger, Bergamot into Maninka, Coffee, finishing with Cacao, Woody Notes.",
     "longDescription": "The Scent Private Accord by Hugo Boss is a fresh, spicy, warm fragrance with a confident masculine character. It opens with Ginger, Bergamot, creating the first bright and expressive impression. The heart develops through Maninka, Coffee, Pepper, adding texture and character as the scent settles. In the dry down, Cacao, Woody Notes provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, spicy, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/the-scent-private-accord-hugo-boss-men-50ml-cc3d50b9.webp"
   },
   {
     "id": "the-scent-private-accord-for-her-hugo-boss-women",
@@ -3450,7 +3450,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh and warm fragrance that develops from Mandarin Orange into Coffee, Osmanthus, finishing with Cacao, Tonka Bean.",
     "longDescription": "The Scent Private Accord For Her by Hugo Boss is a fresh, warm fragrance with an elegant feminine character. It opens with Mandarin Orange, creating the first bright and expressive impression. The heart develops through Coffee, Osmanthus, adding texture and character as the scent settles. In the dry down, Cacao, Tonka Bean provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/the-scent-private-accord-for-her-hugo-boss-women-50ml-fd3b07d3.webp"
   },
   {
     "id": "the-scent-pure-accord-for-her-hugo-boss-women",
@@ -3473,7 +3473,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh fragrance that develops from Bergamot into Osmanthus, finishing with Musk.",
     "longDescription": "The Scent Pure Accord For Her by Hugo Boss is a fresh fragrance with an elegant feminine character. It opens with Bergamot, creating the first bright and expressive impression. The heart develops through Osmanthus, adding texture and character as the scent settles. In the dry down, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/the-scent-pure-accord-for-her-hugo-boss-women-50ml-2ea1fd37.webp"
   },
   {
     "id": "the-scent-pure-accord-for-him-hugo-boss-men",
@@ -3496,7 +3496,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy fragrance that develops from Ginger into Maninka, finishing with White Suede.",
     "longDescription": "The Scent Pure Accord For Him by Hugo Boss is a spicy fragrance with a confident masculine character. It opens with Ginger, creating the first bright and expressive impression. The heart develops through Maninka, adding texture and character as the scent settles. In the dry down, White Suede provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy spicy fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/the-scent-pure-accord-for-him-hugo-boss-men-50ml-32347fac.webp"
   },
   {
     "id": "l-eau-d-issey-pour-homme-issey-miyake-men",
@@ -3539,7 +3539,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and spicy fragrance that develops from Yuzu, Lemon into Blue Lotus, Nutmeg, finishing with Tahitian Vetiver, Musk.",
     "longDescription": "L'Eau d'Issey Pour Homme by Issey Miyake is a fresh, aquatic, spicy fragrance with a confident masculine character. It opens with Yuzu, Lemon, Bergamot, Lemon Verbena, creating the first bright and expressive impression. The heart develops through Blue Lotus, Nutmeg, Lily-of-the-Valley, Bourbon Geranium, adding texture and character as the scent settles. In the dry down, Tahitian Vetiver, Musk, Cedar, Sandalwood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic, spicy fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/l-eau-d-issey-pour-homme-issey-miyake-men-50ml-7fc13e13.webp"
   },
   {
     "id": "l-eau-d-issey-pour-homme-intense-issey-miyake-men",
@@ -3573,7 +3573,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and deep fragrance that develops from Yuzu, Bergamot into Nutmeg, Lotus, finishing with Incense, Papyrus.",
     "longDescription": "L'Eau d'Issey Pour Homme Intense by Issey Miyake is a fresh, spicy, deep fragrance with a confident masculine character. It opens with Yuzu, Bergamot, Orange, Mandarin Orange, creating the first bright and expressive impression. The heart develops through Nutmeg, Lotus, Cinnamon, Saffron, adding texture and character as the scent settles. In the dry down, Incense, Papyrus, Ambergris, Benzoin provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, spicy, deep fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/l-eau-d-issey-pour-homme-intense-issey-miyake-men-50ml-98c1ecf6.webp"
   },
   {
     "id": "l-eau-d-issey-pour-homme-sport-issey-miyake-men",
@@ -3600,7 +3600,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and woody fragrance that develops from Grapefruit, Bergamot into Nutmeg, Leather, finishing with Vetiver, Cedar.",
     "longDescription": "L'Eau D'Issey Pour Homme Sport by Issey Miyake is a fresh, spicy, woody fragrance with a confident masculine character. It opens with Grapefruit, Bergamot, creating the first bright and expressive impression. The heart develops through Nutmeg, Leather, adding texture and character as the scent settles. In the dry down, Vetiver, Cedar, Ambergris provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/l-eau-d-issey-pour-homme-sport-issey-miyake-men-50ml-ad2d554d.webp"
   },
   {
     "id": "nuit-d-issey-polaris-issey-miyake-men",
@@ -3630,7 +3630,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and warm fragrance that develops from Black Pepper, Cypress into Agarwood, Patchouli, finishing with Leather, Vanilla.",
     "longDescription": "Nuit D'Issey Polaris by Issey Miyake is a fresh, spicy, warm fragrance with a confident masculine character. It opens with Black Pepper, Cypress, Bergamot, creating the first bright and expressive impression. The heart develops through Agarwood, Patchouli, Cedar, adding texture and character as the scent settles. In the dry down, Leather, Vanilla, Amber, Labdanum provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, spicy, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/nuit-d-issey-polaris-issey-miyake-men-50ml-c1b48332.webp"
   },
   {
     "id": "le-men-jean-paul-gaultier-men",
@@ -3663,7 +3663,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Lavender, Mint into Cinnamon, Orange Blossom, finishing with Vanilla, Tonka Bean.",
     "longDescription": "Le Men by Jean Paul Gaultier is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Lavender, Mint, Cardamom, Bergamot, creating the first bright and expressive impression. The heart develops through Cinnamon, Orange Blossom, Caraway, adding texture and character as the scent settles. In the dry down, Vanilla, Tonka Bean, Amber, Sandalwood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/le-men-jean-paul-gaultier-men-50ml-b8c96f2f.webp"
   },
   {
     "id": "man-ice-jimmy-choo-men",
@@ -3693,7 +3693,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh and woody fragrance that develops from Citron, Bergamot into Vetiver, Patchouli, finishing with Musk, Moss.",
     "longDescription": "Man Ice by Jimmy Choo is a fresh, woody fragrance with a confident masculine character. It opens with Citron, Bergamot, Mandarin Orange, creating the first bright and expressive impression. The heart develops through Vetiver, Patchouli, Cedar, Apple, adding texture and character as the scent settles. In the dry down, Musk, Moss, Ambroxan provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/man-ice-jimmy-choo-men-50ml-db2d2692.webp"
   },
   {
     "id": "man-intense-jimmy-choo-men",
@@ -3722,7 +3722,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and warm fragrance that develops from Lavender, Melon into Black Pepper, Artemisia, finishing with Tonka Bean, Patchouli.",
     "longDescription": "Man Intense by Jimmy Choo is a fresh, spicy, warm fragrance with a confident masculine character. It opens with Lavender, Melon, Mandarin Orange, creating the first bright and expressive impression. The heart develops through Black Pepper, Artemisia, Geranium, adding texture and character as the scent settles. In the dry down, Tonka Bean, Patchouli, Labdanum provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, spicy, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/man-intense-jimmy-choo-men-50ml-75f652cc.webp"
   },
   {
     "id": "baccarat-rouge-540-maison-francis-kurkdjian-unisex",
@@ -3776,7 +3776,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy and deep fragrance that develops from Juniper Berries, Pink Pepper into Mate, Orris, finishing with Leather, Birch.",
     "longDescription": "Irish Leather by Memo Paris is a spicy, deep fragrance with a versatile, genderless character. It opens with Juniper Berries, Pink Pepper, Clary Sage, creating the first bright and expressive impression. The heart develops through Mate, Orris, adding texture and character as the scent settles. In the dry down, Leather, Birch, Amber provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy spicy, deep fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/irish-leather-memo-paris-unisex-50ml-54337aeb.webp"
   },
   {
     "id": "star-walker-mont-blanc-men",
@@ -3806,7 +3806,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and woody fragrance that develops from Bamboo, Bergamot into Sandalwood, White Musk, finishing with Ginger, Fir Resin.",
     "longDescription": "Star Walker by Mont Blanc is a fresh, spicy, woody fragrance with a confident masculine character. It opens with Bamboo, Bergamot, Mandarin Orange, creating the first bright and expressive impression. The heart develops through Sandalwood, White Musk, Cedar, adding texture and character as the scent settles. In the dry down, Ginger, Fir Resin, Nutmeg, Amber provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/star-walker-mont-blanc-men-50ml-cb1fcb09.webp"
   },
   {
     "id": "voyage-nautica-men",
@@ -3860,7 +3860,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and warm fragrance that develops from Cinnamon, Blood Mandarin into Tobacco, Myrrh, finishing with Tonka Bean, Patchouli.",
     "longDescription": "1 Milion Prive by Paco Rabanne is a fresh, spicy, warm fragrance with a confident masculine character. It opens with Cinnamon, Blood Mandarin, creating the first bright and expressive impression. The heart develops through Tobacco, Myrrh, adding texture and character as the scent settles. In the dry down, Tonka Bean, Patchouli provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, spicy, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/1-milion-prive-paco-rabanne-men-50ml-dc4f59fa.webp"
   },
   {
     "id": "1-million-paco-rabanne-men",
@@ -3888,7 +3888,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Blood Mandarin, Grapefruit into Cinnamon, Rose, finishing with Amber, Leather.",
     "longDescription": "1 Million $ by Paco Rabanne is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Blood Mandarin, Grapefruit, Mint, creating the first bright and expressive impression. The heart develops through Cinnamon, Rose, adding texture and character as the scent settles. In the dry down, Amber, Leather, Patchouli provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/1-million-paco-rabanne-men-50ml-9bfced4c.webp"
   },
   {
     "id": "1-million-intense-paco-rabanne-men",
@@ -3919,7 +3919,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Blood Mandarin, Cardamom into Rose, Cinnamon, finishing with Leather, Sandalwood.",
     "longDescription": "1 Million Intense by Paco Rabanne is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Blood Mandarin, Cardamom, Black Pepper, Saffron, creating the first bright and expressive impression. The heart develops through Rose, Cinnamon, Neroli, adding texture and character as the scent settles. In the dry down, Leather, Sandalwood, Patchouli, Orris Root provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/1-million-intense-paco-rabanne-men-50ml-4c050282.webp"
   },
   {
     "id": "1-million-lucky-paco-rabanne-men",
@@ -3952,7 +3952,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and warm fragrance that develops from Plum, Grapefruit into Hazelnut, Honey, finishing with Amberwood, Patchouli.",
     "longDescription": "1 Million Lucky by Paco Rabanne is a fresh, floral, warm fragrance with a confident masculine character. It opens with Plum, Grapefruit, Bergamot, creating the first bright and expressive impression. The heart develops through Hazelnut, Honey, Cedar, Cashmere Wood, adding texture and character as the scent settles. In the dry down, Amberwood, Patchouli, Vetiver, Oakmoss provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, floral, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/1-million-lucky-paco-rabanne-men-50ml-3ece8bc7.webp"
   },
   {
     "id": "invictus-paco-rabanne-men",
@@ -3981,7 +3981,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and floral fragrance that develops from Sea Notes, Grapefruit into Bay Leaf, Jasmine, finishing with Ambergris, Guaiac Wood.",
     "longDescription": "Invictus by Paco Rabanne is a fresh, aquatic, floral fragrance with a confident masculine character. It opens with Sea Notes, Grapefruit, Mandarin Orange, creating the first bright and expressive impression. The heart develops through Bay Leaf, Jasmine, adding texture and character as the scent settles. In the dry down, Ambergris, Guaiac Wood, Oakmoss, Patchouli provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/invictus-paco-rabanne-men-50ml-99005ddf.webp"
   },
   {
     "id": "invictus-legend-paco-rabanne-men",
@@ -4009,7 +4009,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and spicy fragrance that develops from Sea Salt, Grapefruit into Bay Leaf, Geranium, finishing with Red Amber, Guaiac Wood.",
     "longDescription": "Invictus Legend by Paco Rabanne is a fresh, aquatic, spicy fragrance with a confident masculine character. It opens with Sea Salt, Grapefruit, Sea Notes, creating the first bright and expressive impression. The heart develops through Bay Leaf, Geranium, Spices, adding texture and character as the scent settles. In the dry down, Red Amber, Guaiac Wood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic, spicy fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/invictus-legend-paco-rabanne-men-50ml-281c004d.webp"
   },
   {
     "id": "paco-rabanne-pour-homme-paco-rabanne-men",
@@ -4040,7 +4040,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A floral, warm, and woody fragrance that develops from Rosemary, Clary Sage into Lavender, Geranium, finishing with Oakmoss, Honey.",
     "longDescription": "Paco Rabanne Pour Homme by Paco Rabanne is a floral, warm, woody fragrance with a confident masculine character. It opens with Rosemary, Clary Sage, Brazilian Rosewood, creating the first bright and expressive impression. The heart develops through Lavender, Geranium, Tonka Bean, adding texture and character as the scent settles. In the dry down, Oakmoss, Honey, Musk, Amber provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy floral, warm, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/paco-rabanne-pour-homme-paco-rabanne-men-50ml-c3288d43.webp"
   },
   {
     "id": "paco-rabanne-pure-xs-paco-rabanne-men",
@@ -4075,7 +4075,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and warm fragrance that develops from Ginger, Thyme into Vanilla, Liquor, finishing with Myrrh, Sugar.",
     "longDescription": "Paco Rabanne Pure XS by Paco Rabanne is a fresh, spicy, warm fragrance with a confident masculine character. It opens with Ginger, Thyme, Grapefruit, Bergamot, creating the first bright and expressive impression. The heart develops through Vanilla, Liquor, Cinnamon, Leather, adding texture and character as the scent settles. In the dry down, Myrrh, Sugar, Cedar, Cashmeran provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, spicy, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/paco-rabanne-pure-xs-paco-rabanne-men-50ml-9b1ca888.webp"
   },
   {
     "id": "paco-rabanne-pure-xs-for-her-paco-rabanne-women",
@@ -4104,7 +4104,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Ylang-Ylang, Bergamot into Popcorn, Vanilla, finishing with Coconut, Sandalwood.",
     "longDescription": "Paco Rabanne Pure XS For Her by Paco Rabanne is a fresh, spicy, floral fragrance with an elegant feminine character. It opens with Ylang-Ylang, Bergamot, Pink Pepper, creating the first bright and expressive impression. The heart develops through Popcorn, Vanilla, Orange Blossom, adding texture and character as the scent settles. In the dry down, Coconut, Sandalwood, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/paco-rabanne-pure-xs-for-her-paco-rabanne-women-50ml-e0baac6d.webp"
   },
   {
     "id": "paco-rabanne-pure-xs-night-paco-rabanne-men",
@@ -4131,7 +4131,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy, warm, and deep fragrance that develops from Ginseng, Ginger into Cacao, Vanilla, finishing with Caramel, Myrrh.",
     "longDescription": "Paco Rabanne Pure XS Night by Paco Rabanne is a spicy, warm, deep fragrance with a confident masculine character. It opens with Ginseng, Ginger, creating the first bright and expressive impression. The heart develops through Cacao, Vanilla, Cinnamon, adding texture and character as the scent settles. In the dry down, Caramel, Myrrh provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy spicy, warm, deep fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/paco-rabanne-pure-xs-night-paco-rabanne-men-50ml-f2d7e95d.webp"
   },
   {
     "id": "polo-ralph-lauren-men",
@@ -4172,7 +4172,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Juniper Berries, Basil into Pine Tree Needles, Leather, finishing with Tobacco, Oakmoss.",
     "longDescription": "Polo by RALPH LAUREN is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Juniper Berries, Basil, Artemisia, Caraway, creating the first bright and expressive impression. The heart develops through Pine Tree Needles, Leather, Chamomile, Pepper, adding texture and character as the scent settles. In the dry down, Tobacco, Oakmoss, Patchouli, Cedar provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/polo-ralph-lauren-men-50ml-d35bce70.webp"
   },
   {
     "id": "polo-black-ralph-lauren-men",
@@ -4200,7 +4200,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, warm, and woody fragrance that develops from Mango, Sandalwood into Patchouli, Tonka Bean, finishing with Woody Notes, Sage.",
     "longDescription": "Polo Black by RALPH LAUREN is a fresh, warm, woody fragrance with a confident masculine character. It opens with Mango, Sandalwood, Tangerine, creating the first bright and expressive impression. The heart develops through Patchouli, Tonka Bean, adding texture and character as the scent settles. In the dry down, Woody Notes, Sage, Lemon provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, warm, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/polo-black-ralph-lauren-men-50ml-be8ee733.webp"
   },
   {
     "id": "polo-blue-ralph-lauren-men",
@@ -4232,7 +4232,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh and woody fragrance that develops from Cucumber, Melon into Basil, Sage, finishing with Woodsy Notes, Musk.",
     "longDescription": "Polo Blue by RALPH LAUREN is a fresh, woody fragrance with a confident masculine character. It opens with Cucumber, Melon, Mandarin Orange, creating the first bright and expressive impression. The heart develops through Basil, Sage, Geranium, Suede, adding texture and character as the scent settles. In the dry down, Woodsy Notes, Musk, Vetiver, Oakmoss provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/polo-blue-ralph-lauren-men-50ml-4f1b5932.webp"
   },
   {
     "id": "polo-deep-blue-ralph-lauren-men",
@@ -4262,7 +4262,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and woody fragrance that develops from Green Mango, Grapefruit into Cypress, Clary Sage, finishing with Sea Notes, Ambroxan.",
     "longDescription": "Polo Deep Blue by RALPH LAUREN is a fresh, aquatic, woody fragrance with a confident masculine character. It opens with Green Mango, Grapefruit, Bergamot, creating the first bright and expressive impression. The heart develops through Cypress, Clary Sage, Geranium, adding texture and character as the scent settles. In the dry down, Sea Notes, Ambroxan, Fir Resin, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/polo-deep-blue-ralph-lauren-men-50ml-f9002c44.webp"
   },
   {
     "id": "polo-double-black-ralph-lauren-men",
@@ -4289,7 +4289,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy, warm, and woody fragrance that develops from Mango, Pepper into Roasted Coffee Beans, Indonesian Nutmeg, finishing with Woody Notes, Cardamom.",
     "longDescription": "Polo Double Black by RALPH LAUREN is a spicy, warm, woody fragrance with a confident masculine character. It opens with Mango, Pepper, creating the first bright and expressive impression. The heart develops through Roasted Coffee Beans, Indonesian Nutmeg, adding texture and character as the scent settles. In the dry down, Woody Notes, Cardamom, Juniper Berries provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy spicy, warm, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/polo-double-black-ralph-lauren-men-50ml-980bfff3.webp"
   },
   {
     "id": "polo-supreme-oud-ralph-lauren-men",
@@ -4314,7 +4314,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy and woody fragrance that develops from Cinnamon, Pink Pepper into Agarwood, finishing with Guaiac Wood, Vetiver.",
     "longDescription": "POLO SUPREME OUD by RALPH LAUREN is a spicy, woody fragrance with a confident masculine character. It opens with Cinnamon, Pink Pepper, creating the first bright and expressive impression. The heart develops through Agarwood, adding texture and character as the scent settles. In the dry down, Guaiac Wood, Vetiver provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy spicy, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/polo-supreme-oud-ralph-lauren-men-50ml-4b8fbe2c.webp"
   },
   {
     "id": "ralph-lauren-women-ralph-lauren-women",
@@ -4343,7 +4343,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and woody fragrance that develops from Pear, Rhubarb into Tuberose, Orange Blossom, finishing with Hazelnut, Sandalwood.",
     "longDescription": "Ralph Lauren Women by RALPH LAUREN is a fresh, floral, woody fragrance with an elegant feminine character. It opens with Pear, Rhubarb, Black Currant, creating the first bright and expressive impression. The heart develops through Tuberose, Orange Blossom, Turkish Rose, adding texture and character as the scent settles. In the dry down, Hazelnut, Sandalwood, Woody Notes provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/ralph-lauren-women-ralph-lauren-women-50ml-e5887042.webp"
   },
   {
     "id": "safari-for-men-ralph-lauren-men",
@@ -4383,7 +4383,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Lavender, Bergamot into Carnation, Cinnamon, finishing with Leather, Oakmoss.",
     "longDescription": "Safari For Men by RALPH LAUREN is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Lavender, Bergamot, Aldehydes, Coriander, creating the first bright and expressive impression. The heart develops through Carnation, Cinnamon, Tarragon, Jasmine, adding texture and character as the scent settles. In the dry down, Leather, Oakmoss, Sandalwood, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/safari-for-men-ralph-lauren-men-50ml-076df62a.webp"
   },
   {
     "id": "safari-for-women-ralph-lauren-women",
@@ -4421,7 +4421,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and woody fragrance that develops from Galbanum, Hyacinth into Iris, Orris Root, finishing with Oakmoss, Vetiver.",
     "longDescription": "Safari For Women by RALPH LAUREN is a fresh, floral, woody fragrance with an elegant feminine character. It opens with Galbanum, Hyacinth, Mandarin Orange, Narcissus, creating the first bright and expressive impression. The heart develops through Iris, Orris Root, Jasmine, Lily-of-the-Valley, adding texture and character as the scent settles. In the dry down, Oakmoss, Vetiver, Sandalwood, Amber provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/safari-for-women-ralph-lauren-women-50ml-78ddb754.webp"
   },
   {
     "id": "cigar-remy-latour-men",
@@ -4455,7 +4455,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and woody fragrance that develops from Plum, Pineapple into Bay Leaf, Marigold, finishing with Tobacco, Patchouli.",
     "longDescription": "Cigar by Remy Latour is a fresh, floral, woody fragrance with a confident masculine character. It opens with Plum, Pineapple, Bergamot, Amalfi Lemon, creating the first bright and expressive impression. The heart develops through Bay Leaf, Marigold, Geranium, Jasmine, adding texture and character as the scent settles. In the dry down, Tobacco, Patchouli, Sandalwood, Cedar provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/cigar-remy-latour-men-50ml-34373b8f.webp"
   },
   {
     "id": "acqua-essenziale-blu-salvatore-ferragamo-men",
@@ -4485,7 +4485,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and warm fragrance that develops from Cardamom, Calabrian Bergamot into Lavender, Cedar, finishing with Tonka Bean, Ambroxan.",
     "longDescription": "Acqua Essenziale Blu by Salvatore Ferragamo is a fresh, spicy, warm fragrance with a confident masculine character. It opens with Cardamom, Calabrian Bergamot, Lemon, creating the first bright and expressive impression. The heart develops through Lavender, Cedar, Cypriol, adding texture and character as the scent settles. In the dry down, Tonka Bean, Ambroxan, Benzoin, Patchouli provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, spicy, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/acqua-essenziale-blu-salvatore-ferragamo-men-50ml-97b419bf.webp"
   },
   {
     "id": "uomo-urban-feel-salvatore-ferragamo-men",
@@ -4516,7 +4516,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and warm fragrance that develops from Clary Sage, Bergamot into Cumin, Driftwood, finishing with Ambroxan, Labdanum.",
     "longDescription": "Uomo Urban Feel by Salvatore Ferragamo is a fresh, aquatic, warm fragrance with a confident masculine character. It opens with Clary Sage, Bergamot, Ozone, Coffee, creating the first bright and expressive impression. The heart develops through Cumin, Driftwood, Cedar, adding texture and character as the scent settles. In the dry down, Ambroxan, Labdanum, Patchouli, Incense provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, aquatic, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/uomo-urban-feel-salvatore-ferragamo-men-50ml-1bbf76b1.webp"
   },
   {
     "id": "black-orchid-tom-ford-women",
@@ -4548,7 +4548,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and warm fragrance that develops from Black Truffle, Ylang-Ylang into Black Orchid Accord, Lotus Wood, finishing with Patchouli, Sandalwood.",
     "longDescription": "Black Orchid is a bold, opulent fragrance from Tom Ford that blends rich dark florals and woods with luxe accords. It opens with black truffle, ylang-ylang, bergamot and black currant, moves into a heart of black orchid, lotus wood and dark floral tones, then dries down to patchouli, sandalwood, vanilla, incense and vetiver.\n\nPerfect for:\n\nSpecial occasions, night wear, or when you want to make a memorable statement\nFormal dinners, upscale events, or elegant evenings out\nAnyone who enjoys dark florals, rich woods and a fragrance with presence and luxury",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/black-orchid-tom-ford-women-50ml-76b025b0.webp"
   },
   {
     "id": "black-orchid-parfum-tom-ford-unisex",
@@ -4574,7 +4574,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A floral, woody, and deep fragrance that develops from Truffle, Plum into Rum, Ylang-Ylang, finishing with Patchouli.",
     "longDescription": "Black Orchid Parfum by Tom Ford is a floral, woody, deep fragrance with a versatile, genderless character. It opens with Truffle, Plum, creating the first bright and expressive impression. The heart develops through Rum, Ylang-Ylang, Black Orchid, adding texture and character as the scent settles. In the dry down, Patchouli provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy floral, woody, deep fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/black-orchid-parfum-tom-ford-unisex-50ml-ed5d1972.webp"
   },
   {
     "id": "metallique-tom-ford-women",
@@ -4604,7 +4604,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Aldehydes, Pink Pepper into Heliotrope, Lily-of-the-Valley, finishing with Vanilla, Ambrette.",
     "longDescription": "Metallique by Tom Ford is a fresh, spicy, floral fragrance with an elegant feminine character. It opens with Aldehydes, Pink Pepper, Bergamot, creating the first bright and expressive impression. The heart develops through Heliotrope, Lily-of-the-Valley, Hawthorn, adding texture and character as the scent settles. In the dry down, Vanilla, Ambrette, Peru Balsam, Sandalwood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/metallique-tom-ford-women-50ml-f4840441.webp"
   },
   {
     "id": "neroli-portofino-tom-ford-unisex",
@@ -4638,7 +4638,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and deep fragrance that develops from Bergamot, Mandarin Orange into African Orange Flower, Neroli, finishing with Amber, Ambrette.",
     "longDescription": "Neroli Portofino by Tom Ford is a fresh, floral, deep fragrance with a versatile, genderless character. It opens with Bergamot, Mandarin Orange, Lemon, Bitter Orange, creating the first bright and expressive impression. The heart develops through African Orange Flower, Neroli, Jasmine, Pitosporum, adding texture and character as the scent settles. In the dry down, Amber, Ambrette, Angelica provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, floral, deep fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/neroli-portofino-tom-ford-unisex-50ml-20dc3692.webp"
   },
   {
     "id": "noir-tom-ford-men",
@@ -4711,7 +4711,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Cardamom, Nutmeg into Kulfi, Rose, finishing with Vanilla, Amber.",
     "longDescription": "Noir Extreme by Tom Ford is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Cardamom, Nutmeg, Saffron, Mandarin Orange, creating the first bright and expressive impression. The heart develops through Kulfi, Rose, Mastic, Orange Blossom, adding texture and character as the scent settles. In the dry down, Vanilla, Amber, Woody Notes, Sandalwood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/noir-extreme-tom-ford-men-50ml-337f8092.webp"
   },
   {
     "id": "ombre-leather-tom-ford-unisex",
@@ -4737,7 +4737,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy, floral, and woody fragrance that develops from Cardamom into Leather, Jasmine Sambac, finishing with Amber, Moss.",
     "longDescription": "Ombre Leather by Tom Ford is a spicy, floral, woody fragrance with a versatile, genderless character. It opens with Cardamom, creating the first bright and expressive impression. The heart develops through Leather, Jasmine Sambac, adding texture and character as the scent settles. In the dry down, Amber, Moss, Patchouli provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy spicy, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/ombre-leather-tom-ford-unisex-50ml-f1f22c1b.webp"
   },
   {
     "id": "oud-wood-tom-ford-unisex",
@@ -4766,7 +4766,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy, floral, and warm fragrance that develops from Pepper, Cardamom into Oud (Agarwood), Sandalwood, finishing with Amber, Tonka Bean.",
     "longDescription": "Oud Wood by Tom Ford is a luxurious woody-oriental scent that exudes warmth and mystery. It begins with spicy accents of cardamom and pink pepper, moves into a smoky heart dominated by rare oud, sandalwood, and vetiver, then settles into a deep base of amber, tonka bean, and vanilla.\n\nPerfect for:\n\nEvening wear or cooler weather\nFormal occasions or when you want to make a statement\nThose who appreciate rich, smoky woods and a touch of sweetness",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/oud-wood-tom-ford-unisex-50ml-efd0bfc1.webp"
   },
   {
     "id": "oud-wood-intense-tom-ford-unisex",
@@ -4792,7 +4792,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy and woody fragrance that develops from Angelica, Cypress into Ginger, Castoreum, finishing with Agarwood, Juniper.",
     "longDescription": "Oud Wood Intense by Tom Ford is a spicy, woody fragrance with a versatile, genderless character. It opens with Angelica, Cypress, creating the first bright and expressive impression. The heart develops through Ginger, Castoreum, adding texture and character as the scent settles. In the dry down, Agarwood, Juniper provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy spicy, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/oud-wood-intense-tom-ford-unisex-50ml-8187e58e.webp"
   },
   {
     "id": "tobacco-oud-tom-ford-unisex",
@@ -4824,7 +4824,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy, warm, and woody fragrance that develops from Whiskey into Cinnamon, Coriander, finishing with Tobacco, Agarwood.",
     "longDescription": "Tobacco Oud by Tom Ford is a spicy, warm, woody fragrance with a versatile, genderless character. It opens with Whiskey, creating the first bright and expressive impression. The heart develops through Cinnamon, Coriander, Spicy Notes, adding texture and character as the scent settles. In the dry down, Tobacco, Agarwood, Incense, Sandalwood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy spicy, warm, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/tobacco-oud-tom-ford-unisex-50ml-58874818.webp"
   },
   {
     "id": "tobacco-vanille-tom-ford-unisex",
@@ -4852,7 +4852,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A warm, woody, and deep fragrance that develops from Tobacco Leaf, Spicy Notes into Vanilla, Cacao, finishing with Dried Fruits, Woody Notes.",
     "longDescription": "Tobacco Vanille feels like stepping into a richly appointed club room: warm, spicy tobacco leaf mingles with creamy vanilla and soft accents of cocoa and tonka bean. The middle adds tobacco blossom and dried fruit undertones, then it settles into woods and deep sweet spice for a luxurious, opulent dry down.\n\nPerfect for:\n\nCool evenings or winters\nSpecial occasions or times you want to feel extra cozy and rich\nThose who love sweet-oriental gourmands with tobacco and vanilla",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/tobacco-vanille-tom-ford-unisex-50ml-cc5b5d1c.webp"
   },
   {
     "id": "tom-ford-for-men-tom-ford-men",
@@ -4889,7 +4889,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Ginger, Mandarin Orange into Tobacco Leaf, Tunisian Orange Blossom, finishing with Amber, Cedar.",
     "longDescription": "Tom Ford For Men by Tom Ford is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Ginger, Mandarin Orange, Lemon Leaf, Bergamot, creating the first bright and expressive impression. The heart develops through Tobacco Leaf, Tunisian Orange Blossom, Pepper, Grapefruit Blossom, adding texture and character as the scent settles. In the dry down, Amber, Cedar, Patchouli, Vetiver provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/tom-ford-for-men-tom-ford-men-50ml-88e55d88.webp"
   },
   {
     "id": "tuscan-leather-tom-ford-unisex",
@@ -4918,7 +4918,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy, floral, and woody fragrance that develops from Raspberry, Saffron into Olibanum, Jasmine, finishing with Leather, Suede.",
     "longDescription": "Tuscan Leather by Tom Ford is a spicy, floral, woody fragrance with a versatile, genderless character. It opens with Raspberry, Saffron, Thyme, creating the first bright and expressive impression. The heart develops through Olibanum, Jasmine, adding texture and character as the scent settles. In the dry down, Leather, Suede, Woody Notes, Amber provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy spicy, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/tuscan-leather-tom-ford-unisex-50ml-ca13480e.webp"
   },
   {
     "id": "tuscan-leather-intense-tom-ford-unisex",
@@ -4946,7 +4946,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy, floral, and woody fragrance that develops from Raspberry, Saffron into Leather, Jasmine, finishing with Suede, Amber.",
     "longDescription": "Tuscan Leather Intense by Tom Ford is a spicy, floral, woody fragrance with a versatile, genderless character. It opens with Raspberry, Saffron, Davana, creating the first bright and expressive impression. The heart develops through Leather, Jasmine, adding texture and character as the scent settles. In the dry down, Suede, Amber, Woody Notes provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy spicy, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/tuscan-leather-intense-tom-ford-unisex-50ml-a0c2ce33.webp"
   },
   {
     "id": "vanille-fatale-tom-ford-unisex",
@@ -4985,7 +4985,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Saffron, Coriander into Barley, Coffee, finishing with Madagascar Vanilla, Suede.",
     "longDescription": "Vanille Fatale by Tom Ford is a fresh, spicy, floral fragrance with a versatile, genderless character. It opens with Saffron, Coriander, Myrrh, Olibanum, creating the first bright and expressive impression. The heart develops through Barley, Coffee, Plum, Frangipani, adding texture and character as the scent settles. In the dry down, Madagascar Vanilla, Suede, Tobacco, Mahogany provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/vanille-fatale-tom-ford-unisex-50ml-fb04a8f2.webp"
   },
   {
     "id": "bright-crystal-versace-women",
@@ -5014,7 +5014,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh and floral fragrance that develops from Yuzu, Pomegranate into Peony, Lotus, finishing with Musk, Mahogany.",
     "longDescription": "Bright Crystal by Versace is a fresh, luminous floral-fruity scent that opens with icy accords, pomegranate and yuzu for a bright, juicy start. The heart softens into peony, lotus and magnolia petals, giving a watery floral feel. Finally, warm musk, mahogany, and amber round it out for a soft, elegant, feminine finish.\n\nPerfect for:\n\nDaytime wear, spring/summer\nCausal outings, brunches, daytime events\nThose who like soft florals with fruity sparkle and a clean dry down",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/bright-crystal-versace-women-50ml-036d638a.webp"
   },
   {
     "id": "crystal-noir-versace-women",
@@ -5044,7 +5044,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Pepper, Ginger into Coconut, Gardenia, finishing with Sandalwood, Musk.",
     "longDescription": "Crystal Noir by Versace is a fresh, spicy, floral fragrance with an elegant feminine character. It opens with Pepper, Ginger, Cardamom, creating the first bright and expressive impression. The heart develops through Coconut, Gardenia, Orange Blossom, Peony, adding texture and character as the scent settles. In the dry down, Sandalwood, Musk, Amber provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/crystal-noir-versace-women-50ml-68a00ac8.webp"
   },
   {
     "id": "eros-versace-men",
@@ -5075,7 +5075,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, warm, and woody fragrance that develops from Mint, Green Apple into Tonka Bean, Ambroxan, finishing with Madagascar Vanilla, Virginian Cedar.",
     "longDescription": "Eros by Versace is a fresh, warm, woody fragrance with a confident masculine character. It opens with Mint, Green Apple, Lemon, creating the first bright and expressive impression. The heart develops through Tonka Bean, Ambroxan, Geranium, adding texture and character as the scent settles. In the dry down, Madagascar Vanilla, Virginian Cedar, Atlas Cedar, Vetiver provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, warm, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/eros-versace-men-50ml-c9c8bfe8.webp"
   },
   {
     "id": "eros-flame-versace-men",
@@ -5109,7 +5109,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Mandarin Orange, Black Pepper into Pepper, Geranium, finishing with Vanilla, Tonka Bean.",
     "longDescription": "Eros Flame by Versace is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Mandarin Orange, Black Pepper, Chinotto, Lemon, creating the first bright and expressive impression. The heart develops through Pepper, Geranium, Rose, adding texture and character as the scent settles. In the dry down, Vanilla, Tonka Bean, Sandalwood, Texas Cedar provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/eros-flame-versace-men-50ml-e5301d10.webp"
   },
   {
     "id": "the-dreamer-versace-men",
@@ -5137,7 +5137,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A floral and deep fragrance that develops from Juniper, Tarragon into Iris, Lily, finishing with Tobacco Blossom, Amber.",
     "longDescription": "The Dreamer by Versace is a floral, deep fragrance with a confident masculine character. It opens with Juniper, Tarragon, Artemisia, creating the first bright and expressive impression. The heart develops through Iris, Lily, Flax, adding texture and character as the scent settles. In the dry down, Tobacco Blossom, Amber provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy floral, deep fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/the-dreamer-versace-men-50ml-de836c32.webp"
   },
   {
     "id": "versace-man-eau-fraiche-versace-men",
@@ -5171,7 +5171,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Lemon, Bergamot into Cedar, Tarragon, finishing with Musk, Woodsy Notes.",
     "longDescription": "Versace Man Eau Fraiche by Versace is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Lemon, Bergamot, Carambola, Cardamom, creating the first bright and expressive impression. The heart develops through Cedar, Tarragon, Sage, Pepper, adding texture and character as the scent settles. In the dry down, Musk, Woodsy Notes, Saffron, Amber provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/versace-man-eau-fraiche-versace-men-50ml-0e9918dc.webp"
   },
   {
     "id": "versace-pour-femme-dylan-blue-versace-women",
@@ -5205,7 +5205,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy, floral, and woody fragrance that develops from Black Currant, Granny Smith Apple into Peach, Petalia, finishing with Musk, White Woods.",
     "longDescription": "Versace Pour Femme Dylan Blue by Versace is a spicy, floral, woody fragrance with an elegant feminine character. It opens with Black Currant, Granny Smith Apple, Clover, Forget-Me-Not, creating the first bright and expressive impression. The heart develops through Peach, Petalia, Rose Hip, Rose, adding texture and character as the scent settles. In the dry down, Musk, White Woods, Styrax, Patchouli provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy spicy, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/versace-pour-femme-dylan-blue-versace-women-50ml-9e3f332c.webp"
   },
   {
     "id": "versace-pour-homme-versace-men",
@@ -5236,7 +5236,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and warm fragrance that develops from Lemon, Bergamot into Hyacinth, Cedar, finishing with Tonka Bean, Musk.",
     "longDescription": "Versace Pour Homme by Versace is a fresh, floral, warm fragrance with a confident masculine character. It opens with Lemon, Bergamot, Neroli, Rose de Mai, creating the first bright and expressive impression. The heart develops through Hyacinth, Cedar, Clary Sage, Geranium, adding texture and character as the scent settles. In the dry down, Tonka Bean, Musk, Amber provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, floral, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/versace-pour-homme-versace-men-50ml-0d2ea0c4.webp"
   },
   {
     "id": "versace-pour-homme-dylan-blue-versace-men",
@@ -5269,7 +5269,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and spicy fragrance that develops from Calabrian Bergamot, Grapefruit into Ambroxan, Patchouli, finishing with Incense, Musk.",
     "longDescription": "Versace Pour Homme Dylan Blue by Versace is a fresh, aquatic, spicy fragrance with a confident masculine character. It opens with Calabrian Bergamot, Grapefruit, Water Notes, Fig Leaf, creating the first bright and expressive impression. The heart develops through Ambroxan, Patchouli, Black Pepper, Violet Leaf, adding texture and character as the scent settles. In the dry down, Incense, Musk, Tonka Bean, Saffron provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic, spicy fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/versace-pour-homme-dylan-blue-versace-men-50ml-468dc590.webp"
   },
   {
     "id": "versace-pour-homme-oud-noir-versace-men",
@@ -5298,7 +5298,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and woody fragrance that develops from Black Pepper, Bitter Orange into Saffron, Cardamom, finishing with Agarwood, Patchouli.",
     "longDescription": "Versace Pour Homme Oud Noir by Versace is a fresh, spicy, woody fragrance with a confident masculine character. It opens with Black Pepper, Bitter Orange, Neroli, creating the first bright and expressive impression. The heart develops through Saffron, Cardamom, Olibanum, adding texture and character as the scent settles. In the dry down, Agarwood, Patchouli, Leatherwood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/versace-pour-homme-oud-noir-versace-men-50ml-dd3b584c.webp"
   },
   {
     "id": "flower-bomb-victor-rolf-women",
@@ -5329,7 +5329,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and warm fragrance that develops from Tea, Bergamot into Orchid, Jasmine, finishing with Patchouli, Musk.",
     "longDescription": "Flower Bomb by Victor Rolf is a fresh, floral, warm fragrance with an elegant feminine character. It opens with Tea, Bergamot, Osmanthus, creating the first bright and expressive impression. The heart develops through Orchid, Jasmine, Rose, Freesia, adding texture and character as the scent settles. In the dry down, Patchouli, Musk, Vanilla provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, floral, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/flower-bomb-victor-rolf-women-50ml-7774b232.webp"
   },
   {
     "id": "bombshell-victoria-s-secret-women",
@@ -5362,7 +5362,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and warm fragrance that develops from Passionfruit, Grapefruit into Peony, Red Berries, finishing with Musk, Woody Notes.",
     "longDescription": "Bombshell by Victoria’s Secret is a vibrant floral-fruity fragrance that delights from the first spray. It opens with a burst of passionfruit, grapefruit, pineapple, tangerine, and strawberry. The heart softens with peony, red berries, vanilla orchid, jasmine, and lily-of-the-valley. Finally, the base anchors the scent with musk, woody elements, and oakmoss, giving it a lush, feminine finish.\n\nPerfect for:\n\nDay or night when you want a bold, confident, playful scent\nParties, dates, nights out\nThose who love fruity florals with a strong sweet & floral profile",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/bombshell-victoria-s-secret-women-50ml-7d4cd31a.webp"
   },
   {
     "id": "tease-rebel-victoria-s-secret-women",
@@ -5385,7 +5385,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A floral and deep fragrance that develops from Violet Leaf into Wild Rose, finishing with White Leather.",
     "longDescription": "Tease Rebel by Victoria's Secret is a floral, deep fragrance with an elegant feminine character. It opens with Violet Leaf, creating the first bright and expressive impression. The heart develops through Wild Rose, adding texture and character as the scent settles. In the dry down, White Leather provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy floral, deep fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/tease-rebel-victoria-s-secret-women-50ml-79ae9d0e.webp"
   },
   {
     "id": "spicebomb-viktor-rolf-men",
@@ -5440,7 +5440,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy, warm, and deep fragrance that develops from Lavender into Cinnamon, Saffron, finishing with Tobacco, Vanilla.",
     "longDescription": "SpiceBomb Extreme by Viktor RolF is a spicy, warm, deep fragrance with a confident masculine character. It opens with Lavender, creating the first bright and expressive impression. The heart develops through Cinnamon, Saffron, adding texture and character as the scent settles. In the dry down, Tobacco, Vanilla provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy spicy, warm, deep fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/spicebomb-extreme-viktor-rolf-men-50ml-b54366a0.webp"
   },
   {
     "id": "black-opium-yves-saint-laurent-women",
@@ -5471,7 +5471,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Pear, Pink Pepper into Coffee, Jasmine, finishing with Vanilla, Patchouli.",
     "longDescription": "Black Opium by Yves Saint Laurent is a fresh, spicy, floral fragrance with an elegant feminine character. It opens with Pear, Pink Pepper, Orange Blossom, creating the first bright and expressive impression. The heart develops through Coffee, Jasmine, Bitter Almond, Licorice, adding texture and character as the scent settles. In the dry down, Vanilla, Patchouli, Cedar, Cashmere Wood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/black-opium-yves-saint-laurent-women-50ml-681702fc.webp"
   },
   {
     "id": "kouros-yves-saint-laurent-men",
@@ -5511,7 +5511,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Aldehydes, Coriander into Patchouli, Carnation, finishing with Civet, Honey.",
     "longDescription": "Kouros by Yves Saint Laurent is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Aldehydes, Coriander, Clary Sage, Artemisia, creating the first bright and expressive impression. The heart develops through Patchouli, Carnation, Vetiver, Cinnamon, adding texture and character as the scent settles. In the dry down, Civet, Honey, Leather, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/kouros-yves-saint-laurent-men-50ml-e39b53fd.webp"
   },
   {
     "id": "l-homme-ultime-yves-saint-laurent-men",
@@ -5542,7 +5542,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Ginger, Grapefruit into Rose, Sage, finishing with Cedar, Vetiver.",
     "longDescription": "L'Homme Ultime by Yves Saint Laurent is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Ginger, Grapefruit, Cardamom, Bergamot, creating the first bright and expressive impression. The heart develops through Rose, Sage, Geranium, Apple, adding texture and character as the scent settles. In the dry down, Cedar, Vetiver, Cashmere Wood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/l-homme-ultime-yves-saint-laurent-men-50ml-85406c63.webp"
   },
   {
     "id": "opium-yves-saint-laurent-women",
@@ -5590,7 +5590,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Cloves, Pepper into Carnation, Cinnamon, finishing with Myrrh, Incense.",
     "longDescription": "Opium by Yves Saint Laurent is a fresh, spicy, floral fragrance with an elegant feminine character. It opens with Cloves, Pepper, Coriander, West Indian Bay, creating the first bright and expressive impression. The heart develops through Carnation, Cinnamon, Jasmine, Rose, adding texture and character as the scent settles. In the dry down, Myrrh, Incense, Sandalwood, Tolu Balsam provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/opium-yves-saint-laurent-women-50ml-280a7201.webp"
   },
   {
     "id": "opium-pour-homme-yves-saint-laurent-men",
@@ -5617,7 +5617,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy, warm, and woody fragrance that develops from Black Currant, Star Anise into Pepper, Galanga, finishing with Bourbon Vanilla, Tolu Balsam.",
     "longDescription": "Opium Pour Homme by Yves Saint Laurent is a spicy, warm, woody fragrance with a confident masculine character. It opens with Black Currant, Star Anise, creating the first bright and expressive impression. The heart develops through Pepper, Galanga, adding texture and character as the scent settles. In the dry down, Bourbon Vanilla, Tolu Balsam, Atlas Cedar provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy spicy, warm, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/opium-pour-homme-yves-saint-laurent-men-50ml-16a3cd74.webp"
   },
   {
     "id": "y-yves-saint-laurent-men",
@@ -5648,7 +5648,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and warm fragrance that develops from Apple, Ginger into Sage, Juniper Berries, finishing with Amberwood, Tonka Bean.",
     "longDescription": "Y by Yves Saint Laurent is a fresh, spicy, warm fragrance with a confident masculine character. It opens with Apple, Ginger, Bergamot, creating the first bright and expressive impression. The heart develops through Sage, Juniper Berries, Geranium, adding texture and character as the scent settles. In the dry down, Amberwood, Tonka Bean, Cedar, Vetiver provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, spicy, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/y-yves-saint-laurent-men-50ml-3f51dfb9.webp"
   },
   {
     "id": "apple-juice-zara-women",
@@ -5677,7 +5677,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh and floral fragrance that develops from Apple, Citrus into Rose, Jasmine, finishing with Musk, Soft Florals.",
     "longDescription": "Apple Juice by Zara is a fresh floral-fruity fragrance that opens with juicy apple, citrus, and soft berries. The heart blooms with rose, jasmine, violet and peony for a light, feminine touch. It dries down into subtle musky and sweet floral tones, keeping it playful and youthful.\n\nPerfect for:\n\nCasual daytime wear, especially in spring/summer\nActivities like brunch, shopping, or daily errands\nAnyone who enjoys light fruity florals with a sweet finish",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/apple-juice-zara-women-50ml-ba869c18.webp"
   },
   {
     "id": "dunhill-desire-red-alfred-dunhill-men",
@@ -5706,7 +5706,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and warm fragrance that develops from Apple, Lemon into Rose, Teak Wood, finishing with Vanilla, Musk.",
     "longDescription": "Dunhill Desire Red by Alfred Dunhill is a fresh, floral, warm fragrance with a confident masculine character. It opens with Apple, Lemon, Bergamot, Neroli, creating the first bright and expressive impression. The heart develops through Rose, Teak Wood, Patchouli, adding texture and character as the scent settles. In the dry down, Vanilla, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy fresh, floral, warm fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/dunhill-desire-red-alfred-dunhill-men-50ml-d2623e2e.webp"
   },
   {
     "id": "dunhill-desire-blue-alfred-dunhill-men",
@@ -5737,7 +5737,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, aquatic, and floral fragrance that develops from Litchi, Mandarin Orange into Sea Notes, Orange, finishing with Tonka Bean, Musk.",
     "longDescription": "Dunhill Desire Blue by Alfred Dunhill is a fresh, aquatic, floral fragrance with a confident masculine character. It opens with Litchi, Mandarin Orange, Lotus, Bergamot, creating the first bright and expressive impression. The heart develops through Sea Notes, Orange, Brazilian Rosewood, adding texture and character as the scent settles. In the dry down, Tonka Bean, Musk, Benzoin, Amber provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, aquatic, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/dunhill-desire-blue-alfred-dunhill-men-50ml-bb18a7f8.webp"
   },
   {
     "id": "office-for-men-fragrance-one-men",
@@ -5807,7 +5807,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, spicy, and floral fragrance that develops from Aldehydes, Myrrh into Patchouli, Sage, finishing with Leather, Oakmoss.",
     "longDescription": "Aramis by Aramis is a fresh, spicy, floral fragrance with a confident masculine character. It opens with Aldehydes, Myrrh, Artemisia, Clover, creating the first bright and expressive impression. The heart develops through Patchouli, Sage, Jasmine, Cardamom, adding texture and character as the scent settles. In the dry down, Leather, Oakmoss, Musk, Sandalwood provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, spicy, floral fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/aramis-aramis-men-50ml-04a6f756.webp"
   },
   {
     "id": "falcon-leather-matiere-premiere-unisex",
@@ -5832,7 +5832,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A spicy, woody, and deep fragrance that develops from Saffron, Labdanum into Birch Tar, finishing with Agarwood, Benzoin.",
     "longDescription": "Falcon Leather by Matiere Premiere is a spicy, woody, deep fragrance with a versatile, genderless character. It opens with Saffron, Labdanum, creating the first bright and expressive impression. The heart develops through Birch Tar, adding texture and character as the scent settles. In the dry down, Agarwood, Benzoin provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nEvening wear, cooler weather, or special occasions\nDates, dinners, and occasions where you want a richer presence\nThose who enjoy spicy, woody, deep fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/falcon-leather-matiere-premiere-unisex-50ml-81d1978e.webp"
   },
   {
     "id": "oud-and-roses-ahmed-al-maghribi-perfumes-unisex",
@@ -5859,7 +5859,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and woody fragrance that develops from Turkish Rose, Bergamot into Agarwood, Floral Notes, finishing with Amber, Patchouli.",
     "longDescription": "Oud & Roses by Ahmed Al Maghribi Perfumes is a fresh, floral, woody fragrance with a versatile, genderless character. It opens with Turkish Rose, Bergamot, creating the first bright and expressive impression. The heart develops through Agarwood, Floral Notes, adding texture and character as the scent settles. In the dry down, Amber, Patchouli, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/oud-and-roses-ahmed-al-maghribi-perfumes-unisex-50ml-dcc9a579.webp"
   },
   {
     "id": "bergamote-22-le-labo-unisex",
@@ -5887,7 +5887,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh, floral, and woody fragrance that develops from Bergamot, Grapefruit into Orange Blossom, Cedar, finishing with Vetiver, Musk.",
     "longDescription": "Bergamote 22 by Le Labo is a fresh, floral, woody fragrance with a versatile, genderless character. It opens with Bergamot, Grapefruit, Petitgrain, creating the first bright and expressive impression. The heart develops through Orange Blossom, Cedar, adding texture and character as the scent settles. In the dry down, Vetiver, Musk, Amber provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, floral, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/bergamote-22-le-labo-unisex-50ml-4a83a317.webp"
   },
   {
     "id": "daisy-daze-marc-jacobs-women",
@@ -5911,7 +5911,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh and woody fragrance that develops from Mandarin Orange into Mirabelle Plum, finishing with Musk, Creamy Woods.",
     "longDescription": "Daisy Daze by Marc Jacobs is a fresh, woody fragrance with an elegant feminine character. It opens with Mandarin Orange, creating the first bright and expressive impression. The heart develops through Mirabelle Plum, adding texture and character as the scent settles. In the dry down, Musk, Creamy Woods provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/daisy-daze-marc-jacobs-women-50ml-3d8309c1.webp"
   },
   {
     "id": "london-saville-row-mayfair-zara-men",
@@ -5938,7 +5938,7 @@ export const products: Product[] = [
     },
     "shortDescription": "A fresh and woody fragrance that develops from Bergamot, Green Apple into Lavender, Geranium, finishing with Amber, Cedar.",
     "longDescription": "London Saville Row Mayfair by Zara is a fresh, woody fragrance with a confident masculine character. It opens with Bergamot, Green Apple, creating the first bright and expressive impression. The heart develops through Lavender, Geranium, adding texture and character as the scent settles. In the dry down, Amber, Cedar, Musk provide lasting depth, warmth, and balance.\n\nPerfect for:\n\nDaytime wear, warm weather, or casual outings\nWork, travel, and everyday wear when you want a polished scent\nThose who enjoy fresh, woody fragrances",
-    "image": "/product-placeholder.svg"
+    "image": "/product-images/london-saville-row-mayfair-zara-men-50ml-b6702711.webp"
   },
   {
     "id": "sauvage-dior-men",
