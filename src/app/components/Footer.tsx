@@ -13,7 +13,8 @@ export function Footer() {
           <div>
             <Link href="/" className="mb-5 inline-block" aria-label="Euphoric home">
               <Image
-                unoptimized src="/euphoric-logo.png"
+                unoptimized
+                src="/euphoric-logo.png"
                 alt="Euphoric"
                 width={339}
                 height={201}

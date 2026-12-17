@@ -16,9 +16,7 @@ export default async function Page() {
   );
 
   return (
-    <Suspense
-      fallback={<LoadingShop />}
-    >
+    <Suspense fallback={<LoadingShop />}>
       <ShopPage products={products} />
     </Suspense>
   );

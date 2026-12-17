@@ -29,6 +29,14 @@ export function ImageWithFallback(props: React.ImgHTMLAttributes<HTMLImageElemen
       </div>
     </div>
   ) : (
-    <img src={src} srcSet={typeof src === "string" && Object.hasOwn(sources, src) ? sources[src] : undefined} alt={alt} className={className} style={style} {...rest} onError={handleError} />
+    <img
+      src={src}
+      srcSet={typeof src === 'string' && Object.hasOwn(sources, src) ? sources[src] : undefined}
+      alt={alt}
+      className={className}
+      style={style}
+      {...rest}
+      onError={handleError}
+    />
   )
 }
